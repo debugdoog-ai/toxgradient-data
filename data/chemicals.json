@@ -1,1 +1,13 @@
 
+[
+  {
+    "eNumber": "E211",
+    "name": "Sodium Benzoate",
+    "pubchemCid": 517055,
+    "concern": "moderate",
+    "halalStatus": "halal",
+    "toxicityEndpoints": ["Oxidative stress"],
+    "pregnancyNote": null,
+    "sources": ["JECFA"]
+  }
+]
