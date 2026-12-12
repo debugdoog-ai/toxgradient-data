@@ -25,7 +25,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 643,
+    "topPathways": [
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "9.59e-37"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.82e-36"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.22e-31"
+      },
+      {
+        "name": "Signal Transduction",
+        "pValue": "5.43e-29"
+      },
+      {
+        "name": "Disease",
+        "pValue": "3.46e-28"
+      }
+    ]
   },
   {
     "eNumber": "E1000",
@@ -56,7 +79,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 46,
+    "topPathways": [
+      {
+        "name": "Bile acid and bile salt metabolism",
+        "pValue": "1.61e-22"
+      },
+      {
+        "name": "Recycling of bile acids and salts",
+        "pValue": "2.16e-22"
+      },
+      {
+        "name": "Metabolism of steroids",
+        "pValue": "5.85e-18"
+      },
+      {
+        "name": "Metabolism of lipids",
+        "pValue": "2.37e-13"
+      },
+      {
+        "name": "Synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol",
+        "pValue": "1.13e-08"
+      }
+    ]
   },
   {
     "eNumber": "E1001(v)",
@@ -103,7 +149,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 2021 (92nd meeting) — withdrew the earlier 1998 group ADI of 0–0.5 mg/kg bw. (Corrected — this entry previously showed the withdrawn 0.5 mg/kg bw/day figure as if current.)"
+    "adiCitation": "JECFA, 2021 (92nd meeting) — withdrew the earlier 1998 group ADI of 0–0.5 mg/kg bw. (Corrected — this entry previously showed the withdrawn 0.5 mg/kg bw/day figure as if current.)",
+    "pathwayCount": 47,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.03e-09"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "5.34e-05"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "7.52e-05"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Cell Cycle Genes",
+        "pValue": "7.99e-05"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Genes Involved in G2 Cell Cycle Arrest",
+        "pValue": "1.87e-04"
+      }
+    ]
   },
   {
     "eNumber": "E103",
@@ -125,7 +194,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 160,
+    "topPathways": [
+      {
+        "name": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function",
+        "pValue": "9.88e-05"
+      },
+      {
+        "name": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function",
+        "pValue": "9.88e-05"
+      },
+      {
+        "name": "Defective homologous recombination repair (HRR) due to PALB2 loss of function",
+        "pValue": "9.88e-05"
+      },
+      {
+        "name": "Disease",
+        "pValue": "9.88e-05"
+      },
+      {
+        "name": "Defective homologous recombination repair (HRR) due to BRCA1 loss of function",
+        "pValue": "9.88e-05"
+      }
+    ]
   },
   {
     "eNumber": "E104",
@@ -147,7 +239,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 104,
+    "topPathways": [
+      {
+        "name": "DNA Repair",
+        "pValue": "2.55e-17"
+      },
+      {
+        "name": "Diseases of DNA repair",
+        "pValue": "3.02e-11"
+      },
+      {
+        "name": "HDR through Single Strand Annealing (SSA)",
+        "pValue": "2.07e-10"
+      },
+      {
+        "name": "DNA Double-Strand Break Repair",
+        "pValue": "2.51e-10"
+      },
+      {
+        "name": "Presynaptic phase of homologous DNA pairing and strand exchange",
+        "pValue": "2.51e-10"
+      }
+    ]
   },
   {
     "eNumber": "E104",
@@ -189,7 +304,22 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 3,
+    "topPathways": [
+      {
+        "name": "Vitamin B2 (riboflavin) metabolism",
+        "pValue": "3.17e-03"
+      },
+      {
+        "name": "Metabolism of water-soluble vitamins and cofactors",
+        "pValue": "2.80e-02"
+      },
+      {
+        "name": "Metabolism of vitamins and cofactors",
+        "pValue": "2.94e-02"
+      }
+    ]
   },
   {
     "eNumber": "E110",
@@ -233,7 +363,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 100,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "3.20e-23"
+      },
+      {
+        "name": "Immune System",
+        "pValue": "6.17e-19"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "2.14e-17"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.35e-15"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "5.12e-14"
+      }
+    ]
   },
   {
     "eNumber": "E1105",
@@ -280,7 +433,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 37,
+    "topPathways": [
+      {
+        "name": "Xenobiotics",
+        "pValue": "4.44e-28"
+      },
+      {
+        "name": "Biological oxidations",
+        "pValue": "1.11e-27"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "7.51e-24"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "7.75e-21"
+      },
+      {
+        "name": "Aspirin ADME",
+        "pValue": "2.20e-19"
+      }
+    ]
   },
   {
     "eNumber": "E111",
@@ -435,7 +611,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 13,
+    "topPathways": [
+      {
+        "name": "Atorvastatin ADME",
+        "pValue": "3.62e-03"
+      },
+      {
+        "name": "Biosynthesis of maresin-like SPMs",
+        "pValue": "3.62e-03"
+      },
+      {
+        "name": "Biosynthesis of maresins",
+        "pValue": "3.62e-03"
+      },
+      {
+        "name": "Prednisone ADME",
+        "pValue": "3.62e-03"
+      },
+      {
+        "name": "Biosynthesis of DHA-derived SPMs",
+        "pValue": "3.72e-03"
+      }
+    ]
   },
   {
     "eNumber": "E124",
@@ -456,7 +655,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 9,
+    "topPathways": [
+      {
+        "name": "Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)",
+        "pValue": "1.63e-03"
+      },
+      {
+        "name": "Defective SLC6A3 causes Parkinsonism-dystonia infantile (PKDYS)",
+        "pValue": "1.63e-03"
+      },
+      {
+        "name": "Dopamine clearance from the synaptic cleft",
+        "pValue": "4.34e-03"
+      },
+      {
+        "name": "Histidine catabolism",
+        "pValue": "5.21e-03"
+      },
+      {
+        "name": "Metabolism of ingested SeMet, Sec, MeSec into H2Se",
+        "pValue": "5.21e-03"
+      }
+    ]
   },
   {
     "eNumber": "E125",
@@ -553,7 +775,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 93,
+    "topPathways": [
+      {
+        "name": "TNFR2 non-canonical NF-kB pathway",
+        "pValue": "7.34e-13"
+      },
+      {
+        "name": "TNFs bind their physiological receptors",
+        "pValue": "2.22e-10"
+      },
+      {
+        "name": "TNF receptor superfamily (TNFSF) members mediating non-canonical NF-kB pathway",
+        "pValue": "7.36e-08"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "7.52e-08"
+      },
+      {
+        "name": "Prednisone ADME",
+        "pValue": "1.84e-04"
+      }
+    ]
   },
   {
     "eNumber": "E127",
@@ -637,7 +882,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 14,
+    "topPathways": [
+      {
+        "name": "Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE)",
+        "pValue": "4.51e-03"
+      },
+      {
+        "name": "Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET)",
+        "pValue": "4.51e-03"
+      },
+      {
+        "name": "Metabolism of amine-derived hormones",
+        "pValue": "1.31e-02"
+      },
+      {
+        "name": "RHO GTPases activate PAKs",
+        "pValue": "1.31e-02"
+      },
+      {
+        "name": "Loss of Function of TP53 in Cancer",
+        "pValue": "2.30e-02"
+      }
+    ]
   },
   {
     "eNumber": "E130",
@@ -742,7 +1010,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 35,
+    "topPathways": [
+      {
+        "name": "Xenobiotics",
+        "pValue": "5.83e-04"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "2.32e-03"
+      },
+      {
+        "name": "PPARA activates gene expression",
+        "pValue": "2.46e-03"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "2.46e-03"
+      },
+      {
+        "name": "Regulation of lipid metabolism by PPARalpha",
+        "pValue": "2.46e-03"
+      }
+    ]
   },
   {
     "eNumber": "E133",
@@ -770,7 +1061,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 8,
+    "topPathways": [
+      {
+        "name": "Metabolism of amine-derived hormones",
+        "pValue": "3.36e-05"
+      },
+      {
+        "name": "Metabolism of amino acids and derivatives",
+        "pValue": "4.34e-03"
+      },
+      {
+        "name": "Serotonin and melatonin biosynthesis",
+        "pValue": "4.34e-03"
+      },
+      {
+        "name": "Thyroxine biosynthesis",
+        "pValue": "5.42e-03"
+      },
+      {
+        "name": "NGF-stimulated transcription",
+        "pValue": "1.65e-02"
+      }
+    ]
   },
   {
     "eNumber": "E140(i)",
@@ -817,7 +1131,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 94,
+    "topPathways": [
+      {
+        "name": "Interferon alpha/beta signaling",
+        "pValue": "4.39e-10"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "7.31e-10"
+      },
+      {
+        "name": "Interferon Signaling",
+        "pValue": "7.31e-10"
+      },
+      {
+        "name": "Immune System",
+        "pValue": "2.01e-06"
+      },
+      {
+        "name": "Antimicrobial mechanism of IFN-stimulated genes",
+        "pValue": "2.38e-05"
+      }
+    ]
   },
   {
     "eNumber": "E142",
@@ -865,7 +1202,18 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 2,
+    "topPathways": [
+      {
+        "name": "Metabolism of amine-derived hormones",
+        "pValue": "2.06e-02"
+      },
+      {
+        "name": "Thyroxine biosynthesis",
+        "pValue": "2.06e-02"
+      }
+    ]
   },
   {
     "eNumber": "E150",
@@ -908,7 +1256,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 90,
+    "topPathways": [
+      {
+        "name": "CLEC7A/inflammasome pathway",
+        "pValue": "6.59e-05"
+      },
+      {
+        "name": "DEx/H-box helicases activate type I IFN and inflammatory cytokines production",
+        "pValue": "6.59e-05"
+      },
+      {
+        "name": "IkBA variant leads to EDA-ID",
+        "pValue": "6.59e-05"
+      },
+      {
+        "name": "Interleukin-1 processing",
+        "pValue": "6.59e-05"
+      },
+      {
+        "name": "Regulation of NFE2L2 gene expression",
+        "pValue": "6.59e-05"
+      }
+    ]
   },
   {
     "eNumber": "E1505",
@@ -950,7 +1321,26 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 4,
+    "topPathways": [
+      {
+        "name": "Erythrocytes take up carbon dioxide and release oxygen",
+        "pValue": "2.06e-03"
+      },
+      {
+        "name": "Erythrocytes take up oxygen and release carbon dioxide",
+        "pValue": "2.06e-03"
+      },
+      {
+        "name": "O2/CO2 exchange in erythrocytes",
+        "pValue": "2.06e-03"
+      },
+      {
+        "name": "Reversible hydration of carbon dioxide",
+        "pValue": "2.06e-03"
+      }
+    ]
   },
   {
     "eNumber": "E1510",
@@ -1012,7 +1402,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 286,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.40e-14"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "6.01e-12"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "6.01e-12"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "4.23e-10"
+      },
+      {
+        "name": "PKMTs methylate histone lysines",
+        "pValue": "7.54e-10"
+      }
+    ]
   },
   {
     "eNumber": "E1517",
@@ -1054,7 +1467,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 62,
+    "topPathways": [
+      {
+        "name": "Inflammasomes",
+        "pValue": "1.74e-03"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.74e-03"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.74e-03"
+      },
+      {
+        "name": "ATF4 activates genes in response to endoplasmic reticulum  stress",
+        "pValue": "2.35e-03"
+      },
+      {
+        "name": "PERK regulates gene expression",
+        "pValue": "2.66e-03"
+      }
+    ]
   },
   {
     "eNumber": "E1519",
@@ -1102,7 +1538,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 18,
+    "topPathways": [
+      {
+        "name": "Cytosolic sulfonation of small molecules",
+        "pValue": "1.20e-05"
+      },
+      {
+        "name": "Biological oxidations",
+        "pValue": "1.02e-04"
+      },
+      {
+        "name": "Phase II - Conjugation of compounds",
+        "pValue": "4.28e-04"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "3.69e-03"
+      },
+      {
+        "name": "Fructose biosynthesis",
+        "pValue": "1.11e-02"
+      }
+    ]
   },
   {
     "eNumber": "E152",
@@ -1131,7 +1590,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 145,
+    "topPathways": [
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.51e-09"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "4.65e-09"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.57e-08"
+      },
+      {
+        "name": "Immune System",
+        "pValue": "7.06e-07"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "1.97e-05"
+      }
+    ]
   },
   {
     "eNumber": "E1520",
@@ -1182,7 +1664,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 7,
+    "topPathways": [
+      {
+        "name": "Platelet degranulation",
+        "pValue": "2.80e-03"
+      },
+      {
+        "name": "Response to elevated platelet cytosolic Ca2+",
+        "pValue": "2.80e-03"
+      },
+      {
+        "name": "Post-translational protein phosphorylation",
+        "pValue": "1.94e-02"
+      },
+      {
+        "name": "Platelet activation, signaling and aggregation",
+        "pValue": "1.94e-02"
+      },
+      {
+        "name": "Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs)",
+        "pValue": "2.35e-02"
+      }
+    ]
   },
   {
     "eNumber": "E154",
@@ -1245,7 +1750,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 50,
+    "topPathways": [
+      {
+        "name": "Biological oxidations",
+        "pValue": "1.51e-04"
+      },
+      {
+        "name": "Glutathione conjugation",
+        "pValue": "2.51e-04"
+      },
+      {
+        "name": "Regulation of IFNA/IFNB signaling",
+        "pValue": "1.21e-03"
+      },
+      {
+        "name": "Assembly of collagen fibrils and other multimeric structures",
+        "pValue": "1.82e-03"
+      },
+      {
+        "name": "TRAF6 mediated IRF7 activation",
+        "pValue": "1.82e-03"
+      }
+    ]
   },
   {
     "eNumber": "E160a(i)",
@@ -1271,7 +1799,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 127,
+    "topPathways": [
+      {
+        "name": "Biological oxidations",
+        "pValue": "5.26e-06"
+      },
+      {
+        "name": "Signaling by Nuclear Receptors",
+        "pValue": "5.26e-06"
+      },
+      {
+        "name": "Extra-nuclear estrogen signaling",
+        "pValue": "2.33e-05"
+      },
+      {
+        "name": "Developmental Biology",
+        "pValue": "1.22e-04"
+      },
+      {
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": "1.26e-04"
+      }
+    ]
   },
   {
     "eNumber": "E160b(ii)",
@@ -1379,7 +1930,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 258,
+    "topPathways": [
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "1.53e-07"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "5.08e-07"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.52e-06"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "2.52e-06"
+      },
+      {
+        "name": "Apoptotic factor-mediated response",
+        "pValue": "2.52e-06"
+      }
+    ]
   },
   {
     "eNumber": "E163c",
@@ -1400,7 +1974,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 241,
+    "topPathways": [
+      {
+        "name": "Apoptotic factor-mediated response",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Leishmania infection",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "6.21e-07"
+      }
+    ]
   },
   {
     "eNumber": "E163c",
@@ -1421,7 +2018,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 241,
+    "topPathways": [
+      {
+        "name": "Apoptotic factor-mediated response",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Leishmania infection",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "6.21e-07"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "6.21e-07"
+      }
+    ]
   },
   {
     "eNumber": "E164",
@@ -1442,7 +2062,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 81,
+    "topPathways": [
+      {
+        "name": "AKT phosphorylates targets in the cytosol",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT phosphorylates targets in the nucleus",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT-mediated inactivation of FOXO1A",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "Activation of BAD and translocation to mitochondria",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "CD28 dependent PI3K/Akt signaling",
+        "pValue": "1.05e-02"
+      }
+    ]
   },
   {
     "eNumber": "E164",
@@ -1463,7 +2106,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 284,
+    "topPathways": [
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "5.33e-14"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "5.33e-14"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.57e-13"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.06e-11"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "1.29e-09"
+      }
+    ]
   },
   {
     "eNumber": "E164",
@@ -1484,7 +2150,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 81,
+    "topPathways": [
+      {
+        "name": "AKT phosphorylates targets in the cytosol",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT phosphorylates targets in the nucleus",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT-mediated inactivation of FOXO1A",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "Activation of BAD and translocation to mitochondria",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "CD28 dependent PI3K/Akt signaling",
+        "pValue": "1.05e-02"
+      }
+    ]
   },
   {
     "eNumber": "E164",
@@ -1505,7 +2194,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 81,
+    "topPathways": [
+      {
+        "name": "AKT phosphorylates targets in the cytosol",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT phosphorylates targets in the nucleus",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "AKT-mediated inactivation of FOXO1A",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "Activation of BAD and translocation to mitochondria",
+        "pValue": "1.05e-02"
+      },
+      {
+        "name": "CD28 dependent PI3K/Akt signaling",
+        "pValue": "1.05e-02"
+      }
+    ]
   },
   {
     "eNumber": "E170(i)",
@@ -1534,7 +2246,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 37,
+    "topPathways": [
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperone genes",
+        "pValue": "2.52e-02"
+      },
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperones",
+        "pValue": "2.52e-02"
+      },
+      {
+        "name": "Activation of caspases through apoptosome-mediated cleavage",
+        "pValue": "2.52e-02"
+      },
+      {
+        "name": "Apoptotic cleavage of cell adhesion  proteins",
+        "pValue": "2.52e-02"
+      },
+      {
+        "name": "Class B/2 (Secretin family receptors)",
+        "pValue": "2.52e-02"
+      }
+    ]
   },
   {
     "eNumber": "E171",
@@ -1556,7 +2291,30 @@
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 93 (2010)",
     "iarcNote": "Based on occupational inhalation exposure to titanium dioxide dust, not on dietary ingestion of E171. (The EU's 2022 ban of E171 in food was a separate EFSA decision, over possible genotoxicity concerns.)",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 260,
+    "topPathways": [
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "8.57e-41"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.62e-32"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "7.34e-25"
+      },
+      {
+        "name": "Immune System",
+        "pValue": "2.63e-17"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "3.19e-15"
+      }
+    ]
   },
   {
     "eNumber": "E172",
@@ -1598,7 +2356,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 42,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.18e-19"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.87e-11"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.87e-11"
+      },
+      {
+        "name": "Chemokine receptors bind chemokines",
+        "pValue": "4.62e-10"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "5.93e-09"
+      }
+    ]
   },
   {
     "eNumber": "E173",
@@ -1630,7 +2411,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 48,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "6.71e-11"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "9.71e-06"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "2.37e-04"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "2.37e-04"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "2.37e-04"
+      }
+    ]
   },
   {
     "eNumber": "E174",
@@ -1660,7 +2464,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 205,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "2.96e-21"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "2.78e-19"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "5.21e-17"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "5.21e-17"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "2.98e-16"
+      }
+    ]
   },
   {
     "eNumber": "E174",
@@ -1685,7 +2512,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 288,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "9.76e-30"
+      },
+      {
+        "name": "Cell Cycle",
+        "pValue": "8.64e-26"
+      },
+      {
+        "name": "Mitotic G1 phase and G1/S transition",
+        "pValue": "1.53e-25"
+      },
+      {
+        "name": "Cell Cycle, Mitotic",
+        "pValue": "9.92e-25"
+      },
+      {
+        "name": "G1/S Transition",
+        "pValue": "8.62e-21"
+      }
+    ]
   },
   {
     "eNumber": "E175",
@@ -1717,7 +2567,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 170,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "1.64e-10"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "1.61e-09"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "2.63e-08"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "8.76e-08"
+      },
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "8.76e-08"
+      }
+    ]
   },
   {
     "eNumber": "E180",
@@ -1898,7 +2771,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 32,
+    "topPathways": [
+      {
+        "name": "The canonical retinoid cycle in rods (twilight vision)",
+        "pValue": "2.67e-05"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "7.98e-05"
+      },
+      {
+        "name": "Signaling by Nuclear Receptors",
+        "pValue": "5.42e-04"
+      },
+      {
+        "name": "Visual phototransduction",
+        "pValue": "5.42e-04"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "1.28e-03"
+      }
+    ]
   },
   {
     "eNumber": "E210",
@@ -1932,7 +2828,30 @@
     "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw.",
     "noael": "1,310 mg/kg bw/day (rat dietary developmental study)",
     "criticalEffect": "Overall toxicity is low. Not a genotoxicity or carcinogenicity concern — adverse effects on fetal/offspring development were seen only at very high doses, far above normal dietary exposure.",
-    "noaelCitation": "EFSA, 2016 re-evaluation."
+    "noaelCitation": "EFSA, 2016 re-evaluation.",
+    "pathwayCount": 95,
+    "topPathways": [
+      {
+        "name": "Nuclear events mediated by NFE2L2",
+        "pValue": "4.68e-17"
+      },
+      {
+        "name": "KEAP1-NFE2L2 pathway",
+        "pValue": "1.54e-15"
+      },
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "3.47e-15"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "2.44e-13"
+      },
+      {
+        "name": "NFE2L2 regulating anti-oxidant/detoxification enzymes",
+        "pValue": "4.79e-13"
+      }
+    ]
   },
   {
     "eNumber": "E211",
@@ -1967,7 +2886,30 @@
     "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw.",
     "noael": "1,310 mg/kg bw/day (rat dietary developmental study)",
     "criticalEffect": "Overall toxicity is low. Not a genotoxicity or carcinogenicity concern — adverse effects on fetal/offspring development were seen only at very high doses, far above normal dietary exposure.",
-    "noaelCitation": "EFSA, 2016 re-evaluation."
+    "noaelCitation": "EFSA, 2016 re-evaluation.",
+    "pathwayCount": 98,
+    "topPathways": [
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "7.16e-07"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "7.16e-07"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "1.46e-05"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.46e-05"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "2.25e-04"
+      }
+    ]
   },
   {
     "eNumber": "E212",
@@ -2018,7 +2960,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 69,
+    "topPathways": [
+      {
+        "name": "Neuronal System",
+        "pValue": "1.29e-05"
+      },
+      {
+        "name": "TFAP2 (AP-2) family regulates transcription of growth factors and their receptors",
+        "pValue": "2.65e-03"
+      },
+      {
+        "name": "FGFR2 ligand binding and activation",
+        "pValue": "2.75e-03"
+      },
+      {
+        "name": "Phospholipase C-mediated cascade: FGFR1",
+        "pValue": "4.11e-03"
+      },
+      {
+        "name": "Cardiac conduction",
+        "pValue": "5.32e-03"
+      }
+    ]
   },
   {
     "eNumber": "E216",
@@ -2045,7 +3010,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 272,
+    "topPathways": [
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "1.03e-24"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "9.29e-24"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "2.93e-23"
+      },
+      {
+        "name": "Apoptotic factor-mediated response",
+        "pValue": "6.50e-14"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Cell Death Genes",
+        "pValue": "6.90e-13"
+      }
+    ]
   },
   {
     "eNumber": "E218",
@@ -2078,7 +3066,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 222,
+    "topPathways": [
+      {
+        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
+        "pValue": "7.35e-08"
+      },
+      {
+        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
+        "pValue": "7.35e-08"
+      },
+      {
+        "name": "MITF-M-regulated melanocyte development",
+        "pValue": "7.35e-08"
+      },
+      {
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": "2.05e-07"
+      },
+      {
+        "name": "PTK6 Regulates Cell Cycle",
+        "pValue": "5.87e-07"
+      }
+    ]
   },
   {
     "eNumber": "E218",
@@ -2106,7 +3117,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 153,
+    "topPathways": [
+      {
+        "name": "Peptide chain elongation",
+        "pValue": "4.62e-25"
+      },
+      {
+        "name": "Viral mRNA Translation",
+        "pValue": "4.62e-25"
+      },
+      {
+        "name": "Response of EIF2AK4 (GCN2) to amino acid deficiency",
+        "pValue": "6.15e-25"
+      },
+      {
+        "name": "Eukaryotic Translation Elongation",
+        "pValue": "1.47e-24"
+      },
+      {
+        "name": "Eukaryotic Translation Termination",
+        "pValue": "1.47e-24"
+      }
+    ]
   },
   {
     "eNumber": "E220",
@@ -2140,7 +3174,30 @@
     "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
     "noael": null,
     "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
-    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review.",
+    "pathwayCount": 120,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.65e-07"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.65e-07"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "8.23e-07"
+      },
+      {
+        "name": "Detoxification of Reactive Oxygen Species",
+        "pValue": "1.61e-06"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "8.53e-06"
+      }
+    ]
   },
   {
     "eNumber": "E221",
@@ -2165,7 +3222,30 @@
     "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
     "noael": null,
     "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
-    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review.",
+    "pathwayCount": 42,
+    "topPathways": [
+      {
+        "name": "Alanine metabolism",
+        "pValue": "2.74e-02"
+      },
+      {
+        "name": "CASP8 activity is inhibited",
+        "pValue": "2.74e-02"
+      },
+      {
+        "name": "Ciprofloxacin ADME",
+        "pValue": "2.74e-02"
+      },
+      {
+        "name": "Defective RIPK1-mediated regulated necrosis",
+        "pValue": "2.74e-02"
+      },
+      {
+        "name": "Dimerization of procaspase-8",
+        "pValue": "2.74e-02"
+      }
+    ]
   },
   {
     "eNumber": "E222",
@@ -2221,7 +3301,30 @@
     "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
     "noael": null,
     "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
-    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review.",
+    "pathwayCount": 149,
+    "topPathways": [
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "1.71e-11"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "1.24e-08"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "2.28e-08"
+      },
+      {
+        "name": "Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",
+        "pValue": "1.13e-06"
+      },
+      {
+        "name": "Regulated Necrosis",
+        "pValue": "1.13e-06"
+      }
+    ]
   },
   {
     "eNumber": "E224",
@@ -2343,7 +3446,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 32,
+    "topPathways": [
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "1.05e-07"
+      },
+      {
+        "name": "Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET)",
+        "pValue": "1.05e-07"
+      },
+      {
+        "name": "Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE)",
+        "pValue": "1.05e-07"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "5.47e-07"
+      },
+      {
+        "name": "Xenobiotics",
+        "pValue": "9.73e-07"
+      }
+    ]
   },
   {
     "eNumber": "E231",
@@ -2369,7 +3495,30 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "Evidence inadequate to classify either way.",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 26,
+    "topPathways": [
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "1.70e-08"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "6.45e-08"
+      },
+      {
+        "name": "SUMO E3 ligases SUMOylate target proteins",
+        "pValue": "3.34e-05"
+      },
+      {
+        "name": "SUMOylation",
+        "pValue": "3.34e-05"
+      },
+      {
+        "name": "Extra-nuclear estrogen signaling",
+        "pValue": "4.36e-04"
+      }
+    ]
   },
   {
     "eNumber": "E232",
@@ -2424,7 +3573,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 49,
+    "topPathways": [
+      {
+        "name": "Xenobiotics",
+        "pValue": "1.25e-11"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "1.28e-10"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "1.28e-10"
+      },
+      {
+        "name": "Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET)",
+        "pValue": "1.92e-10"
+      },
+      {
+        "name": "Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE)",
+        "pValue": "3.45e-10"
+      }
+    ]
   },
   {
     "eNumber": "E234",
@@ -2445,7 +3617,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 18,
+    "topPathways": [
+      {
+        "name": "Epithelial-Mesenchymal Transition (EMT) during gastrulation",
+        "pValue": "2.24e-02"
+      },
+      {
+        "name": "Regulation of CDH11 gene transcription",
+        "pValue": "2.52e-02"
+      },
+      {
+        "name": "Regulation of CDH11 Expression and Function",
+        "pValue": "2.99e-02"
+      },
+      {
+        "name": "Nuclear events stimulated by ALK signaling in cancer",
+        "pValue": "2.99e-02"
+      },
+      {
+        "name": "Regulation of Homotypic Cell-Cell Adhesion",
+        "pValue": "2.99e-02"
+      }
+    ]
   },
   {
     "eNumber": "E235",
@@ -2491,7 +3686,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 26,
+    "topPathways": [
+      {
+        "name": "SLC transporter disorders",
+        "pValue": "8.35e-03"
+      },
+      {
+        "name": "Disorders of transmembrane transporters",
+        "pValue": "2.03e-02"
+      },
+      {
+        "name": "Loss of Function of TP53 in Cancer",
+        "pValue": "2.03e-02"
+      },
+      {
+        "name": "Defective SLC26A4 causes Pendred syndrome (PDS)",
+        "pValue": "2.03e-02"
+      },
+      {
+        "name": "SLC-mediated transmembrane transport",
+        "pValue": "2.03e-02"
+      }
+    ]
   },
   {
     "eNumber": "E237",
@@ -2596,7 +3814,30 @@
     "iarcGroup": "1",
     "iarcCitation": "Vol. 88 / 100F (2012)",
     "iarcNote": "Sufficient evidence in both humans and animals — IARC's highest-certainty category.",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 59,
+    "topPathways": [
+      {
+        "name": "Gene expression (Transcription)",
+        "pValue": "4.95e-10"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "8.13e-10"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "8.13e-10"
+      },
+      {
+        "name": "Generic Transcription Pathway",
+        "pValue": "2.33e-09"
+      },
+      {
+        "name": "RNA Polymerase II Transcription",
+        "pValue": "2.33e-09"
+      }
+    ]
   },
   {
     "eNumber": "E242",
@@ -2674,7 +3915,30 @@
     "adiCitation": "JECFA, 2002 (59th meeting).",
     "noael": "6.7 mg/kg bw/day, as nitrite ion (2-year rat study)",
     "criticalEffect": "Nitrite's key hazard is methemoglobinemia (reduced oxygen-carrying capacity of blood) — heart and lung effects were the basis for the limit. Infants under 3 months are excluded from the general-population ADI due to higher sensitivity.",
-    "noaelCitation": "JECFA, 2002 (59th meeting)."
+    "noaelCitation": "JECFA, 2002 (59th meeting).",
+    "pathwayCount": 27,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "6.72e-06"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.31e-04"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.38e-03"
+      },
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "5.94e-03"
+      },
+      {
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "pValue": "5.94e-03"
+      }
+    ]
   },
   {
     "eNumber": "E251",
@@ -2724,7 +3988,30 @@
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
     "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
-    "adiCitation": "JECFA, 1995 (44th meeting)."
+    "adiCitation": "JECFA, 1995 (44th meeting).",
+    "pathwayCount": 6,
+    "topPathways": [
+      {
+        "name": "Apoptosis induced DNA fragmentation",
+        "pValue": "6.22e-03"
+      },
+      {
+        "name": "Scavenging by Class A Receptors",
+        "pValue": "6.80e-03"
+      },
+      {
+        "name": "Golgi Associated Vesicle Biogenesis",
+        "pValue": "2.50e-02"
+      },
+      {
+        "name": "Apoptotic execution phase",
+        "pValue": "2.50e-02"
+      },
+      {
+        "name": "Iron uptake and transport",
+        "pValue": "2.50e-02"
+      }
+    ]
   },
   {
     "eNumber": "E260",
@@ -2750,7 +4037,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 40,
+    "topPathways": [
+      {
+        "name": "Biological oxidations",
+        "pValue": "2.48e-04"
+      },
+      {
+        "name": "STAT3 nuclear events downstream of ALK signaling",
+        "pValue": "5.47e-03"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "9.08e-03"
+      },
+      {
+        "name": "Regulation of TP53 Activity through Acetylation",
+        "pValue": "1.43e-02"
+      },
+      {
+        "name": "Paracetamol ADME",
+        "pValue": "1.43e-02"
+      }
+    ]
   },
   {
     "eNumber": "E261",
@@ -2793,7 +4103,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 28,
+    "topPathways": [
+      {
+        "name": "Biological oxidations",
+        "pValue": "6.60e-06"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "2.59e-04"
+      },
+      {
+        "name": "RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs)",
+        "pValue": "1.26e-03"
+      },
+      {
+        "name": "Metabolism",
+        "pValue": "1.26e-03"
+      },
+      {
+        "name": "Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET)",
+        "pValue": "1.26e-03"
+      }
+    ]
   },
   {
     "eNumber": "E262(ii)",
@@ -3036,7 +4369,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 236,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "6.68e-10"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "8.54e-10"
+      },
+      {
+        "name": "Formation of the cornified envelope",
+        "pValue": "8.54e-10"
+      },
+      {
+        "name": "Estrogen-dependent gene expression",
+        "pValue": "3.03e-07"
+      },
+      {
+        "name": "ESR-mediated signaling",
+        "pValue": "7.94e-07"
+      }
+    ]
   },
   {
     "eNumber": "E270",
@@ -3083,7 +4439,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997).",
+    "pathwayCount": 10,
+    "topPathways": [
+      {
+        "name": "Regulation of MITF-M dependent genes involved in metabolism",
+        "pValue": "2.67e-04"
+      },
+      {
+        "name": "Transcriptional activation of mitochondrial biogenesis",
+        "pValue": "2.59e-03"
+      },
+      {
+        "name": "FOXO-mediated transcription",
+        "pValue": "2.99e-03"
+      },
+      {
+        "name": "Regulation of FOXO transcriptional activity by acetylation",
+        "pValue": "2.99e-03"
+      },
+      {
+        "name": "Mitochondrial biogenesis",
+        "pValue": "5.93e-03"
+      }
+    ]
   },
   {
     "eNumber": "E281",
@@ -3105,7 +4484,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997).",
+    "pathwayCount": 27,
+    "topPathways": [
+      {
+        "name": "Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE)",
+        "pValue": "2.56e-05"
+      },
+      {
+        "name": "Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET)",
+        "pValue": "2.56e-05"
+      },
+      {
+        "name": "Biological oxidations",
+        "pValue": "7.01e-05"
+      },
+      {
+        "name": "Metabolic disorders of biological oxidation enzymes",
+        "pValue": "1.99e-04"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "4.77e-04"
+      }
+    ]
   },
   {
     "eNumber": "E282",
@@ -3130,7 +4532,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997).",
+    "pathwayCount": 46,
+    "topPathways": [
+      {
+        "name": "Defective DNA double strand break response due to BRCA1 loss of function",
+        "pValue": "5.07e-03"
+      },
+      {
+        "name": "Defective DNA double strand break response due to BARD1 loss of function",
+        "pValue": "5.07e-03"
+      },
+      {
+        "name": "Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function",
+        "pValue": "1.21e-02"
+      },
+      {
+        "name": "Diseases of DNA Double-Strand Break Repair",
+        "pValue": "1.21e-02"
+      },
+      {
+        "name": "Defective homologous recombination repair (HRR) due to PALB2 loss of function",
+        "pValue": "1.21e-02"
+      }
+    ]
   },
   {
     "eNumber": "E284",
@@ -3158,7 +4583,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 109,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "3.62e-12"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.62e-12"
+      },
+      {
+        "name": "Unfolded Protein Response (UPR)",
+        "pValue": "4.56e-12"
+      },
+      {
+        "name": "KEAP1-NFE2L2 pathway",
+        "pValue": "2.53e-09"
+      },
+      {
+        "name": "PERK regulates gene expression",
+        "pValue": "2.53e-09"
+      }
+    ]
   },
   {
     "eNumber": "E290",
@@ -3223,7 +4671,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 38,
+    "topPathways": [
+      {
+        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "pValue": "1.34e-03"
+      },
+      {
+        "name": "Apoptotic cleavage of cellular proteins",
+        "pValue": "6.71e-03"
+      },
+      {
+        "name": "Apoptotic execution phase",
+        "pValue": "8.55e-03"
+      },
+      {
+        "name": "Regulation of MITF-M dependent genes involved in metabolism",
+        "pValue": "2.24e-02"
+      },
+      {
+        "name": "Stimulation of the cell death response by PAK-2p34",
+        "pValue": "2.24e-02"
+      }
+    ]
   },
   {
     "eNumber": "E296",
@@ -3244,7 +4715,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 38,
+    "topPathways": [
+      {
+        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "pValue": "1.34e-03"
+      },
+      {
+        "name": "Apoptotic cleavage of cellular proteins",
+        "pValue": "6.71e-03"
+      },
+      {
+        "name": "Apoptotic execution phase",
+        "pValue": "8.55e-03"
+      },
+      {
+        "name": "Regulation of MITF-M dependent genes involved in metabolism",
+        "pValue": "2.24e-02"
+      },
+      {
+        "name": "Stimulation of the cell death response by PAK-2p34",
+        "pValue": "2.24e-02"
+      }
+    ]
   },
   {
     "eNumber": "E297",
@@ -3265,7 +4759,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 44,
+    "topPathways": [
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "1.71e-03"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.71e-03"
+      },
+      {
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "pValue": "1.71e-03"
+      },
+      {
+        "name": "RAF-independent MAPK1/3 activation",
+        "pValue": "1.71e-03"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.71e-03"
+      }
+    ]
   },
   {
     "eNumber": "E300",
@@ -3297,7 +4814,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 299,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "4.93e-18"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "3.34e-16"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.86e-14"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "3.86e-14"
+      },
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "1.16e-13"
+      }
+    ]
   },
   {
     "eNumber": "E301",
@@ -3339,7 +4879,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 8,
+    "topPathways": [
+      {
+        "name": "Thyroxine biosynthesis",
+        "pValue": "3.38e-12"
+      },
+      {
+        "name": "Metabolism of amine-derived hormones",
+        "pValue": "3.11e-11"
+      },
+      {
+        "name": "Regulation of thyroid hormone activity",
+        "pValue": "5.92e-11"
+      },
+      {
+        "name": "Metabolism of amino acids and derivatives",
+        "pValue": "2.86e-06"
+      },
+      {
+        "name": "Metabolism",
+        "pValue": "2.82e-03"
+      }
+    ]
   },
   {
     "eNumber": "E304(ii)",
@@ -3398,7 +4961,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 423,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "1.31e-15"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.31e-15"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "1.31e-15"
+      },
+      {
+        "name": "Diseases of signal transduction by growth factor receptors and second messengers",
+        "pValue": "7.14e-14"
+      },
+      {
+        "name": "Disease",
+        "pValue": "1.70e-12"
+      }
+    ]
   },
   {
     "eNumber": "E307c",
@@ -3488,7 +5074,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA / WHO Food Additives Series 21."
+    "adiCitation": "JECFA / WHO Food Additives Series 21.",
+    "pathwayCount": 17,
+    "topPathways": [
+      {
+        "name": "Constitutive Signaling by Aberrant PI3K in Cancer",
+        "pValue": "5.94e-03"
+      },
+      {
+        "name": "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",
+        "pValue": "5.94e-03"
+      },
+      {
+        "name": "PI3K/AKT Signaling in Cancer",
+        "pValue": "5.94e-03"
+      },
+      {
+        "name": "Negative regulation of the PI3K/AKT network",
+        "pValue": "5.94e-03"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "2.72e-02"
+      }
+    ]
   },
   {
     "eNumber": "E311",
@@ -3515,7 +5124,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA / WHO Food Additives Series 21."
+    "adiCitation": "JECFA / WHO Food Additives Series 21.",
+    "pathwayCount": 22,
+    "topPathways": [
+      {
+        "name": "Synthesis of bile acids and bile salts via 27-hydroxycholesterol",
+        "pValue": "3.37e-10"
+      },
+      {
+        "name": "Synthesis of bile acids and bile salts via 24-hydroxycholesterol",
+        "pValue": "3.37e-10"
+      },
+      {
+        "name": "Synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol",
+        "pValue": "1.64e-09"
+      },
+      {
+        "name": "Synthesis of bile acids and bile salts",
+        "pValue": "6.04e-09"
+      },
+      {
+        "name": "Bile acid and bile salt metabolism",
+        "pValue": "1.38e-08"
+      }
+    ]
   },
   {
     "eNumber": "E312",
@@ -3545,7 +5177,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA / WHO Food Additives Series 21."
+    "adiCitation": "JECFA / WHO Food Additives Series 21.",
+    "pathwayCount": 7,
+    "topPathways": [
+      {
+        "name": "Activation of NOXA and translocation to mitochondria",
+        "pValue": "3.97e-02"
+      },
+      {
+        "name": "Androgen biosynthesis",
+        "pValue": "3.97e-02"
+      },
+      {
+        "name": "BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members",
+        "pValue": "3.97e-02"
+      },
+      {
+        "name": "Defective LFNG causes SCDO3",
+        "pValue": "3.97e-02"
+      },
+      {
+        "name": "Noncanonical activation of NOTCH3",
+        "pValue": "3.97e-02"
+      }
+    ]
   },
   {
     "eNumber": "E313",
@@ -3566,7 +5221,22 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 3,
+    "topPathways": [
+      {
+        "name": "Androgen biosynthesis",
+        "pValue": "5.97e-03"
+      },
+      {
+        "name": "Metabolism of steroid hormones",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "Metabolism of steroids",
+        "pValue": "2.73e-02"
+      }
+    ]
   },
   {
     "eNumber": "E315",
@@ -3642,7 +5312,30 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 71 (1999)",
     "iarcNote": "Evidence inadequate to classify either way.",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 480,
+    "topPathways": [
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "4.69e-31"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "3.46e-27"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "8.14e-26"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.03e-25"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.74e-20"
+      }
+    ]
   },
   {
     "eNumber": "E319",
@@ -3667,7 +5360,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA / WHO Food Additives Series 21. (Corrected — this entry previously showed 0.7 mg/kg bw/day, which doesn't match any published JECFA figure for TBHQ.)"
+    "adiCitation": "JECFA / WHO Food Additives Series 21. (Corrected — this entry previously showed 0.7 mg/kg bw/day, which doesn't match any published JECFA figure for TBHQ.)",
+    "pathwayCount": 226,
+    "topPathways": [
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "3.23e-20"
+      },
+      {
+        "name": "KEAP1-NFE2L2 pathway",
+        "pValue": "3.23e-20"
+      },
+      {
+        "name": "Nuclear events mediated by NFE2L2",
+        "pValue": "5.93e-20"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.37e-19"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "3.70e-19"
+      }
+    ]
   },
   {
     "eNumber": "E320",
@@ -3706,7 +5422,30 @@
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 40 (1986)",
     "iarcNote": "Based on forestomach tumors in rodents at high doses; IARC's own later mechanistic review found this tumor pathway may not be relevant to humans, though the classification itself hasn't been formally revoked.",
-    "adiCitation": "JECFA, 1988 (33rd meeting) — as BHA alone or combined with BHT."
+    "adiCitation": "JECFA, 1988 (33rd meeting) — as BHA alone or combined with BHT.",
+    "pathwayCount": 223,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "2.04e-11"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "2.04e-11"
+      },
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "1.25e-09"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "8.85e-09"
+      },
+      {
+        "name": "Activation of the AP-1 family of transcription factors",
+        "pValue": "1.63e-08"
+      }
+    ]
   },
   {
     "eNumber": "E321",
@@ -3752,7 +5491,30 @@
     "adiCitation": "JECFA, 1996.",
     "noael": "25 mg/kg bw/day (two independent 2-generation reproductive-toxicity studies in rats)",
     "criticalEffect": "Reproductive-organ and liver-enzyme changes in rat offspring. Not considered a genotoxicity concern; a liver-tumor finding in male rats occurred only at doses roughly 10x above this NOAEL.",
-    "noaelCitation": "JECFA, 1996; EFSA, 2012 re-evaluation."
+    "noaelCitation": "JECFA, 1996; EFSA, 2012 re-evaluation.",
+    "pathwayCount": 63,
+    "topPathways": [
+      {
+        "name": "Plasma lipoprotein assembly, remodeling, and clearance",
+        "pValue": "9.54e-06"
+      },
+      {
+        "name": "Regulation of lipid metabolism by PPARalpha",
+        "pValue": "4.11e-05"
+      },
+      {
+        "name": "PPARA activates gene expression",
+        "pValue": "4.11e-05"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "4.11e-05"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "2.88e-04"
+      }
+    ]
   },
   {
     "eNumber": "E322a",
@@ -3804,7 +5566,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 22,
+    "topPathways": [
+      {
+        "name": "NFE2L2 regulating TCA cycle genes",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "NFE2L2 regulating MDR associated enzymes",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "NFE2L2 regulating ER-stress associated genes",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "NFE2L2 regulating inflammation associated genes",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "NFE2L2 regulates pentose phosphate pathway genes",
+        "pValue": "1.58e-02"
+      }
+    ]
   },
   {
     "eNumber": "E325",
@@ -3825,7 +5610,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 35,
+    "topPathways": [
+      {
+        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
+        "pValue": "1.20e-02"
+      },
+      {
+        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
+        "pValue": "1.20e-02"
+      },
+      {
+        "name": "RHOBTB3 ATPase cycle",
+        "pValue": "1.20e-02"
+      },
+      {
+        "name": "Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes",
+        "pValue": "1.20e-02"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest",
+        "pValue": "1.20e-02"
+      }
+    ]
   },
   {
     "eNumber": "E327",
@@ -3870,7 +5678,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 53,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "2.55e-07"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "6.73e-07"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "2.03e-05"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "7.82e-05"
+      },
+      {
+        "name": "MITF-M-dependent gene expression",
+        "pValue": "3.20e-04"
+      }
+    ]
   },
   {
     "eNumber": "E330",
@@ -3892,7 +5723,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 8,
+    "topPathways": [
+      {
+        "name": "Events associated with phagocytolytic activity of PMN cells",
+        "pValue": "6.15e-03"
+      },
+      {
+        "name": "Neutrophil degranulation",
+        "pValue": "1.57e-02"
+      },
+      {
+        "name": "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",
+        "pValue": "2.21e-02"
+      },
+      {
+        "name": "Detoxification of Reactive Oxygen Species",
+        "pValue": "2.21e-02"
+      },
+      {
+        "name": "ROS and RNS production in phagocytes",
+        "pValue": "2.21e-02"
+      }
+    ]
   },
   {
     "eNumber": "E330",
@@ -4069,7 +5923,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 30,
+    "topPathways": [
+      {
+        "name": "Cross-presentation of particulate exogenous antigens (phagosomes)",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "Intracellular metabolism of fatty acids regulates insulin secretion",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "TYSND1 cleaves peroxisomal proteins",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "Scavenging by Class B Receptors",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "Free fatty acids regulate insulin secretion",
+        "pValue": "1.79e-02"
+      }
+    ]
   },
   {
     "eNumber": "E335(i)",
@@ -4337,7 +6214,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 660,
+    "topPathways": [
+      {
+        "name": "Signal Transduction",
+        "pValue": "8.75e-31"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.15e-28"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "1.73e-25"
+      },
+      {
+        "name": "Cell Cycle",
+        "pValue": "5.14e-22"
+      },
+      {
+        "name": "Cell Cycle, Mitotic",
+        "pValue": "5.86e-22"
+      }
+    ]
   },
   {
     "eNumber": "E339(i)",
@@ -4402,7 +6302,26 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 4,
+    "topPathways": [
+      {
+        "name": "Pyrophosphate hydrolysis",
+        "pValue": "1.90e-03"
+      },
+      {
+        "name": "Cytosolic tRNA aminoacylation",
+        "pValue": "7.60e-03"
+      },
+      {
+        "name": "tRNA Aminoacylation",
+        "pValue": "8.86e-03"
+      },
+      {
+        "name": "Translation",
+        "pValue": "4.62e-02"
+      }
+    ]
   },
   {
     "eNumber": "E340",
@@ -4488,7 +6407,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 10,
+    "topPathways": [
+      {
+        "name": "Chemokine receptors bind chemokines",
+        "pValue": "6.01e-04"
+      },
+      {
+        "name": "Peptide ligand-binding receptors",
+        "pValue": "3.56e-03"
+      },
+      {
+        "name": "G alpha (i) signalling events",
+        "pValue": "5.05e-03"
+      },
+      {
+        "name": "Class A/1 (Rhodopsin-like receptors)",
+        "pValue": "5.05e-03"
+      },
+      {
+        "name": "GPCR ligand binding",
+        "pValue": "7.95e-03"
+      }
+    ]
   },
   {
     "eNumber": "E341(i)",
@@ -4704,7 +6646,22 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 3,
+    "topPathways": [
+      {
+        "name": "Organic anion transport by SLC22 transporters",
+        "pValue": "2.26e-03"
+      },
+      {
+        "name": "SLC-mediated transport of organic anions",
+        "pValue": "7.46e-03"
+      },
+      {
+        "name": "SLC-mediated transmembrane transport",
+        "pValue": "3.74e-02"
+      }
+    ]
   },
   {
     "eNumber": "E356",
@@ -4769,7 +6726,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 147,
+    "topPathways": [
+      {
+        "name": "Inflammasomes",
+        "pValue": "1.49e-06"
+      },
+      {
+        "name": "Regulation of NFE2L2 gene expression",
+        "pValue": "9.60e-06"
+      },
+      {
+        "name": "Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",
+        "pValue": "2.57e-05"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "2.57e-05"
+      },
+      {
+        "name": "The NLRP3 inflammasome",
+        "pValue": "3.11e-05"
+      }
+    ]
   },
   {
     "eNumber": "E364(ii)",
@@ -4840,7 +6820,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 190,
+    "topPathways": [
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.94e-15"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "2.64e-15"
+      },
+      {
+        "name": "FOXO-mediated transcription",
+        "pValue": "1.09e-13"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "3.32e-12"
+      },
+      {
+        "name": "Generic Transcription Pathway",
+        "pValue": "2.54e-11"
+      }
+    ]
   },
   {
     "eNumber": "E375",
@@ -4862,7 +6865,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 196,
+    "topPathways": [
+      {
+        "name": "Transcriptional regulation of white adipocyte differentiation",
+        "pValue": "6.17e-11"
+      },
+      {
+        "name": "Adipogenesis",
+        "pValue": "6.04e-10"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.52e-08"
+      },
+      {
+        "name": "PPARA activates gene expression",
+        "pValue": "2.82e-07"
+      },
+      {
+        "name": "Regulation of lipid metabolism by PPARalpha",
+        "pValue": "2.82e-07"
+      }
+    ]
   },
   {
     "eNumber": "E381",
@@ -4883,7 +6909,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 233,
+    "topPathways": [
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.20e-09"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.84e-09"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "5.57e-09"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "5.57e-09"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "2.99e-08"
+      }
+    ]
   },
   {
     "eNumber": "E385",
@@ -4992,7 +7041,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 9,
+    "topPathways": [
+      {
+        "name": "AUF1 (hnRNP D0) binds and destabilizes mRNA",
+        "pValue": "3.12e-02"
+      },
+      {
+        "name": "Extra-nuclear estrogen signaling",
+        "pValue": "3.12e-02"
+      },
+      {
+        "name": "MAPK6/MAPK4 signaling",
+        "pValue": "3.12e-02"
+      },
+      {
+        "name": "Nuclear signaling by ERBB4",
+        "pValue": "3.12e-02"
+      },
+      {
+        "name": "Regulation of mRNA stability by proteins that bind AU-rich elements",
+        "pValue": "3.12e-02"
+      }
+    ]
   },
   {
     "eNumber": "E389",
@@ -5037,7 +7109,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 363,
+    "topPathways": [
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "1.94e-08"
+      },
+      {
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": "5.22e-08"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "5.22e-08"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "5.22e-08"
+      },
+      {
+        "name": "Intracellular signaling by second messengers",
+        "pValue": "7.99e-08"
+      }
+    ]
   },
   {
     "eNumber": "E401",
@@ -5194,7 +7289,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 43,
+    "topPathways": [
+      {
+        "name": "Biogenic amines are oxidatively deaminated to aldehydes by MAOA and MAOB",
+        "pValue": "3.71e-05"
+      },
+      {
+        "name": "Amine Oxidase reactions",
+        "pValue": "5.56e-05"
+      },
+      {
+        "name": "Constitutive Signaling by Aberrant PI3K in Cancer",
+        "pValue": "3.59e-04"
+      },
+      {
+        "name": "PI3K/AKT Signaling in Cancer",
+        "pValue": "5.75e-04"
+      },
+      {
+        "name": "PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling",
+        "pValue": "5.75e-04"
+      }
+    ]
   },
   {
     "eNumber": "E410",
@@ -5287,7 +7405,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 106,
+    "topPathways": [
+      {
+        "name": "Activation of the AP-1 family of transcription factors",
+        "pValue": "7.06e-10"
+      },
+      {
+        "name": "MAPK targets/ Nuclear events mediated by MAP kinases",
+        "pValue": "1.03e-09"
+      },
+      {
+        "name": "MAP kinase activation",
+        "pValue": "6.30e-08"
+      },
+      {
+        "name": "Oxidative Stress Induced Senescence",
+        "pValue": "6.30e-08"
+      },
+      {
+        "name": "Interleukin-17 signaling",
+        "pValue": "8.77e-08"
+      }
+    ]
   },
   {
     "eNumber": "E421",
@@ -5340,7 +7481,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 15,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.86e-04"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "8.08e-04"
+      },
+      {
+        "name": "Activation of Matrix Metalloproteinases",
+        "pValue": "1.45e-03"
+      },
+      {
+        "name": "Degradation of the extracellular matrix",
+        "pValue": "3.95e-03"
+      },
+      {
+        "name": "Extracellular matrix organization",
+        "pValue": "4.00e-03"
+      }
+    ]
   },
   {
     "eNumber": "E422",
@@ -5361,7 +7525,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 36,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "4.27e-07"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "6.87e-06"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "2.57e-04"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "6.18e-04"
+      },
+      {
+        "name": "Passive transport by Aquaporins",
+        "pValue": "6.18e-04"
+      }
+    ]
   },
   {
     "eNumber": "E425(i)",
@@ -5704,7 +7891,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 15,
+    "topPathways": [
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperone genes",
+        "pValue": "2.82e-03"
+      },
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperones",
+        "pValue": "2.82e-03"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "4.62e-03"
+      },
+      {
+        "name": "PERK regulates gene expression",
+        "pValue": "1.26e-02"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.26e-02"
+      }
+    ]
   },
   {
     "eNumber": "E460",
@@ -5725,7 +7935,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 11,
+    "topPathways": [
+      {
+        "name": "TNFR1-mediated ceramide production",
+        "pValue": "9.23e-03"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNF signaling",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNFR1-induced NF-kappa-B signaling pathway",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNFR1-induced proapoptotic signaling",
+        "pValue": "1.41e-02"
+      }
+    ]
   },
   {
     "eNumber": "E460(i)",
@@ -5746,7 +7979,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 11,
+    "topPathways": [
+      {
+        "name": "TNFR1-mediated ceramide production",
+        "pValue": "9.23e-03"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNF signaling",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNFR1-induced NF-kappa-B signaling pathway",
+        "pValue": "1.41e-02"
+      },
+      {
+        "name": "TNFR1-induced proapoptotic signaling",
+        "pValue": "1.41e-02"
+      }
+    ]
   },
   {
     "eNumber": "E461",
@@ -5936,7 +8192,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 25,
+    "topPathways": [
+      {
+        "name": "RUNX1 regulates estrogen receptor mediated transcription",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "RUNX1 regulates transcription of genes involved in WNT signaling",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "TFAP2 (AP-2) family regulates transcription of growth factors and their receptors",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "1.62e-02"
+      },
+      {
+        "name": "Ovarian tumor domain proteases",
+        "pValue": "1.62e-02"
+      }
+    ]
   },
   {
     "eNumber": "E470",
@@ -5957,7 +8236,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 25,
+    "topPathways": [
+      {
+        "name": "RUNX1 regulates estrogen receptor mediated transcription",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "RUNX1 regulates transcription of genes involved in WNT signaling",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "TFAP2 (AP-2) family regulates transcription of growth factors and their receptors",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "1.62e-02"
+      },
+      {
+        "name": "Ovarian tumor domain proteases",
+        "pValue": "1.62e-02"
+      }
+    ]
   },
   {
     "eNumber": "E470",
@@ -6000,7 +8302,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 25,
+    "topPathways": [
+      {
+        "name": "RUNX1 regulates estrogen receptor mediated transcription",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "RUNX1 regulates transcription of genes involved in WNT signaling",
+        "pValue": "9.50e-03"
+      },
+      {
+        "name": "TFAP2 (AP-2) family regulates transcription of growth factors and their receptors",
+        "pValue": "1.58e-02"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "1.62e-02"
+      },
+      {
+        "name": "Ovarian tumor domain proteases",
+        "pValue": "1.62e-02"
+      }
+    ]
   },
   {
     "eNumber": "E471",
@@ -6021,7 +8346,18 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 2,
+    "topPathways": [
+      {
+        "name": "Metabolism of amine-derived hormones",
+        "pValue": "4.30e-03"
+      },
+      {
+        "name": "Thyroxine biosynthesis",
+        "pValue": "4.30e-03"
+      }
+    ]
   },
   {
     "eNumber": "E471",
@@ -6042,7 +8378,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 12,
+    "topPathways": [
+      {
+        "name": "RUNX1 regulates expression of components of tight junctions",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "Regulation of gap junction activity",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "SARS-CoV-2 targets PDZ proteins in cell-cell junction",
+        "pValue": "1.63e-02"
+      },
+      {
+        "name": "Apoptotic cleavage of cell adhesion  proteins",
+        "pValue": "2.68e-02"
+      },
+      {
+        "name": "Response of EIF2AK1 (HRI) to heme deficiency",
+        "pValue": "2.93e-02"
+      }
+    ]
   },
   {
     "eNumber": "E487",
@@ -6068,7 +8427,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 59,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "6.97e-16"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "5.52e-15"
+      },
+      {
+        "name": "Nuclear events mediated by NFE2L2",
+        "pValue": "3.14e-12"
+      },
+      {
+        "name": "KEAP1-NFE2L2 pathway",
+        "pValue": "9.86e-10"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.31e-09"
+      }
+    ]
   },
   {
     "eNumber": "E490",
@@ -6097,7 +8479,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 67,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.29e-12"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "5.61e-08"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "2.07e-06"
+      },
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "1.15e-05"
+      },
+      {
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "pValue": "1.15e-05"
+      }
+    ]
   },
   {
     "eNumber": "E491",
@@ -6160,7 +8565,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 57,
+    "topPathways": [
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation by EBF2",
+        "pValue": "1.54e-04"
+      },
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation",
+        "pValue": "1.54e-04"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "1.54e-04"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "2.18e-04"
+      },
+      {
+        "name": "Transcriptional regulation of white adipocyte differentiation",
+        "pValue": "7.24e-04"
+      }
+    ]
   },
   {
     "eNumber": "E500(i)",
@@ -6211,7 +8639,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 6,
+    "topPathways": [
+      {
+        "name": "Defective SLC4A4 causes renal tubular acidosis, proximal, with ocular abnormalities and mental retardation (pRTA-OA)",
+        "pValue": "8.14e-04"
+      },
+      {
+        "name": "Bicarbonate transporters",
+        "pValue": "4.07e-03"
+      },
+      {
+        "name": "SLC-mediated transport of inorganic anions",
+        "pValue": "9.77e-03"
+      },
+      {
+        "name": "SLC transporter disorders",
+        "pValue": "1.93e-02"
+      },
+      {
+        "name": "Disorders of transmembrane transporters",
+        "pValue": "2.82e-02"
+      }
+    ]
   },
   {
     "eNumber": "E500(iii)",
@@ -6390,7 +8841,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 90,
+    "topPathways": [
+      {
+        "name": "G1/S Transition",
+        "pValue": "9.94e-07"
+      },
+      {
+        "name": "Mitotic G1 phase and G1/S transition",
+        "pValue": "9.94e-07"
+      },
+      {
+        "name": "G0 and Early G1",
+        "pValue": "9.94e-07"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Cell Cycle Genes",
+        "pValue": "9.94e-07"
+      },
+      {
+        "name": "S Phase",
+        "pValue": "1.33e-06"
+      }
+    ]
   },
   {
     "eNumber": "E508",
@@ -6412,7 +8886,22 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 3,
+    "topPathways": [
+      {
+        "name": "Generic Transcription Pathway",
+        "pValue": "2.69e-04"
+      },
+      {
+        "name": "RNA Polymerase II Transcription",
+        "pValue": "5.58e-04"
+      },
+      {
+        "name": "Gene expression (Transcription)",
+        "pValue": "2.48e-03"
+      }
+    ]
   },
   {
     "eNumber": "E509",
@@ -6434,7 +8923,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 40,
+    "topPathways": [
+      {
+        "name": "Diseases of hemostasis",
+        "pValue": "5.76e-06"
+      },
+      {
+        "name": "Gamma-carboxylation of protein precursors",
+        "pValue": "7.02e-06"
+      },
+      {
+        "name": "Removal of aminoterminal propeptides from gamma-carboxylated proteins",
+        "pValue": "7.02e-06"
+      },
+      {
+        "name": "Transport of gamma-carboxylated protein precursors from the endoplasmic reticulum to the Golgi apparatus",
+        "pValue": "7.02e-06"
+      },
+      {
+        "name": "Gamma-carboxylation, transport, and amino-terminal cleavage of proteins",
+        "pValue": "8.79e-06"
+      }
+    ]
   },
   {
     "eNumber": "E510",
@@ -6459,7 +8971,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 79,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.47e-06"
+      },
+      {
+        "name": "Macroautophagy",
+        "pValue": "3.27e-06"
+      },
+      {
+        "name": "Selective autophagy",
+        "pValue": "3.27e-06"
+      },
+      {
+        "name": "Autophagy",
+        "pValue": "5.41e-06"
+      },
+      {
+        "name": "MET activates PTK2 signaling",
+        "pValue": "2.55e-04"
+      }
+    ]
   },
   {
     "eNumber": "E511",
@@ -6481,7 +9016,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 77,
+    "topPathways": [
+      {
+        "name": "Constitutive Signaling by Aberrant PI3K in Cancer",
+        "pValue": "3.04e-04"
+      },
+      {
+        "name": "Constitutive Signaling by EGFRvIII",
+        "pValue": "3.04e-04"
+      },
+      {
+        "name": "Inhibition of Signaling by Overexpressed EGFR",
+        "pValue": "3.04e-04"
+      },
+      {
+        "name": "GRB2 events in ERBB2 signaling",
+        "pValue": "3.04e-04"
+      },
+      {
+        "name": "GRB2 events in EGFR signaling",
+        "pValue": "3.04e-04"
+      }
+    ]
   },
   {
     "eNumber": "E512",
@@ -6525,7 +9083,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 24,
+    "topPathways": [
+      {
+        "name": "Extrinsic Pathway of Fibrin Clot Formation",
+        "pValue": "1.52e-02"
+      },
+      {
+        "name": "RUNX1 regulates transcription of genes involved in WNT signaling",
+        "pValue": "1.52e-02"
+      },
+      {
+        "name": "RUNX1 regulates estrogen receptor mediated transcription",
+        "pValue": "1.52e-02"
+      },
+      {
+        "name": "TFAP2 (AP-2) family regulates transcription of growth factors and their receptors",
+        "pValue": "2.28e-02"
+      },
+      {
+        "name": "Signaling by Receptor Tyrosine Kinases",
+        "pValue": "2.28e-02"
+      }
+    ]
   },
   {
     "eNumber": "E513",
@@ -6660,7 +9241,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 9,
+    "topPathways": [
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "2.06e-02"
+      },
+      {
+        "name": "HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand",
+        "pValue": "2.06e-02"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "2.06e-02"
+      },
+      {
+        "name": "Nuclear signaling by ERBB4",
+        "pValue": "2.06e-02"
+      },
+      {
+        "name": "Signaling by ERBB4",
+        "pValue": "2.06e-02"
+      }
+    ]
   },
   {
     "eNumber": "E518",
@@ -6688,7 +9292,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 11,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "4.16e-03"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.27e-02"
+      },
+      {
+        "name": "CLEC7A/inflammasome pathway",
+        "pValue": "3.11e-02"
+      },
+      {
+        "name": "Interleukin-1 processing",
+        "pValue": "3.50e-02"
+      },
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "4.50e-02"
+      }
+    ]
   },
   {
     "eNumber": "E519",
@@ -6719,7 +9346,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 400,
+    "topPathways": [
+      {
+        "name": "Cell Cycle",
+        "pValue": "2.88e-19"
+      },
+      {
+        "name": "Cell Cycle Checkpoints",
+        "pValue": "6.82e-19"
+      },
+      {
+        "name": "Cell Cycle, Mitotic",
+        "pValue": "1.03e-17"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "6.21e-16"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "1.49e-14"
+      }
+    ]
   },
   {
     "eNumber": "E520",
@@ -6747,7 +9397,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 92,
+    "topPathways": [
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "1.37e-07"
+      },
+      {
+        "name": "Interleukin-1 processing",
+        "pValue": "1.37e-07"
+      },
+      {
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "pValue": "1.37e-07"
+      },
+      {
+        "name": "CLEC7A/inflammasome pathway",
+        "pValue": "9.50e-06"
+      },
+      {
+        "name": "The NLRP3 inflammasome",
+        "pValue": "1.71e-04"
+      }
+    ]
   },
   {
     "eNumber": "E521",
@@ -6832,7 +9505,18 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 2,
+    "topPathways": [
+      {
+        "name": "Interferon gamma signaling",
+        "pValue": "7.88e-03"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.05e-02"
+      }
+    ]
   },
   {
     "eNumber": "E525",
@@ -6857,7 +9541,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 15,
+    "topPathways": [
+      {
+        "name": "Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation",
+        "pValue": "3.06e-03"
+      },
+      {
+        "name": "Interleukin-12 family signaling",
+        "pValue": "3.06e-03"
+      },
+      {
+        "name": "Interleukin-12 signaling",
+        "pValue": "3.06e-03"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "4.38e-03"
+      },
+      {
+        "name": "Platelet degranulation",
+        "pValue": "7.82e-03"
+      }
+    ]
   },
   {
     "eNumber": "E526",
@@ -6882,7 +9589,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 34,
+    "topPathways": [
+      {
+        "name": "Defective VWF cleavage by ADAMTS13 variant",
+        "pValue": "2.47e-02"
+      },
+      {
+        "name": "Defective binding of VWF variant to GPIb:IX:V",
+        "pValue": "2.47e-02"
+      },
+      {
+        "name": "Defective VWF binding to collagen type I",
+        "pValue": "2.47e-02"
+      },
+      {
+        "name": "Enhanced binding of GP1BA variant to VWF multimer:collagen",
+        "pValue": "2.47e-02"
+      },
+      {
+        "name": "Enhanced cleavage of VWF variant by ADAMTS13",
+        "pValue": "2.47e-02"
+      }
+    ]
   },
   {
     "eNumber": "E527",
@@ -6915,7 +9645,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 33,
+    "topPathways": [
+      {
+        "name": "Creatine metabolism",
+        "pValue": "5.66e-05"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.11e-03"
+      },
+      {
+        "name": "Metabolism of amino acids and derivatives",
+        "pValue": "5.57e-03"
+      },
+      {
+        "name": "Chaperone Mediated Autophagy",
+        "pValue": "1.15e-02"
+      },
+      {
+        "name": "Purinergic signaling in leishmaniasis infection",
+        "pValue": "1.15e-02"
+      }
+    ]
   },
   {
     "eNumber": "E527",
@@ -6937,7 +9690,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 20,
+    "topPathways": [
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "7.79e-03"
+      },
+      {
+        "name": "Heme degradation",
+        "pValue": "7.79e-03"
+      },
+      {
+        "name": "Insertion of tail-anchored proteins into the endoplasmic reticulum membrane",
+        "pValue": "7.79e-03"
+      },
+      {
+        "name": "Inflammasomes",
+        "pValue": "7.79e-03"
+      },
+      {
+        "name": "NFE2L2 regulating anti-oxidant/detoxification enzymes",
+        "pValue": "7.79e-03"
+      }
+    ]
   },
   {
     "eNumber": "E528",
@@ -6959,7 +9735,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 33,
+    "topPathways": [
+      {
+        "name": "Highly sodium permeable postsynaptic acetylcholine nicotinic receptors",
+        "pValue": "1.12e-04"
+      },
+      {
+        "name": "Highly calcium permeable nicotinic acetylcholine receptors",
+        "pValue": "1.12e-04"
+      },
+      {
+        "name": "Interleukin-1 processing",
+        "pValue": "1.12e-04"
+      },
+      {
+        "name": "Acetylcholine binding and downstream events",
+        "pValue": "1.21e-04"
+      },
+      {
+        "name": "Highly calcium permeable postsynaptic nicotinic acetylcholine receptors",
+        "pValue": "1.21e-04"
+      }
+    ]
   },
   {
     "eNumber": "E529",
@@ -7008,7 +9807,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 118,
+    "topPathways": [
+      {
+        "name": "Regulated Necrosis",
+        "pValue": "1.39e-17"
+      },
+      {
+        "name": "Apoptosis",
+        "pValue": "4.00e-17"
+      },
+      {
+        "name": "Programmed Cell Death",
+        "pValue": "1.60e-16"
+      },
+      {
+        "name": "Caspase activation via extrinsic apoptotic signalling pathway",
+        "pValue": "1.60e-16"
+      },
+      {
+        "name": "CASP8 activity is inhibited",
+        "pValue": "2.42e-14"
+      }
+    ]
   },
   {
     "eNumber": "E535",
@@ -7142,7 +9964,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 10,
+    "topPathways": [
+      {
+        "name": "Reversible hydration of carbon dioxide",
+        "pValue": "9.79e-15"
+      },
+      {
+        "name": "Erythrocytes take up oxygen and release carbon dioxide",
+        "pValue": "3.17e-08"
+      },
+      {
+        "name": "O2/CO2 exchange in erythrocytes",
+        "pValue": "5.39e-08"
+      },
+      {
+        "name": "Erythrocytes take up carbon dioxide and release oxygen",
+        "pValue": "5.39e-08"
+      },
+      {
+        "name": "Metabolism",
+        "pValue": "9.27e-04"
+      }
+    ]
   },
   {
     "eNumber": "E551",
@@ -7172,7 +10017,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 256,
+    "topPathways": [
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.16e-15"
+      },
+      {
+        "name": "Signal Transduction",
+        "pValue": "2.16e-15"
+      },
+      {
+        "name": "DNA methylation",
+        "pValue": "4.90e-11"
+      },
+      {
+        "name": "Pre-NOTCH Expression and Processing",
+        "pValue": "5.59e-11"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "7.61e-11"
+      }
+    ]
   },
   {
     "eNumber": "E552",
@@ -7193,7 +10061,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 272,
+    "topPathways": [
+      {
+        "name": "Senescence-Associated Secretory Phenotype (SASP)",
+        "pValue": "3.50e-07"
+      },
+      {
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": "1.55e-06"
+      },
+      {
+        "name": "Cellular Senescence",
+        "pValue": "3.39e-06"
+      },
+      {
+        "name": "VEGF binds to VEGFR leading to receptor dimerization",
+        "pValue": "4.85e-06"
+      },
+      {
+        "name": "VEGF ligand-receptor interactions",
+        "pValue": "4.85e-06"
+      }
+    ]
   },
   {
     "eNumber": "E553(i)",
@@ -7299,7 +10190,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 303,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.84e-13"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "4.21e-13"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.94e-12"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "6.29e-11"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.39e-10"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7342,7 +10256,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 90,
+    "topPathways": [
+      {
+        "name": "Biological oxidations",
+        "pValue": "1.03e-04"
+      },
+      {
+        "name": "Phase I - Functionalization of compounds",
+        "pValue": "1.19e-04"
+      },
+      {
+        "name": "Aspirin ADME",
+        "pValue": "3.59e-04"
+      },
+      {
+        "name": "Biosynthesis of maresin-like SPMs",
+        "pValue": "4.60e-04"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "6.00e-04"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7363,7 +10300,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 51,
+    "topPathways": [
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation",
+        "pValue": "1.40e-03"
+      },
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation by EBF2",
+        "pValue": "1.40e-03"
+      },
+      {
+        "name": "Cytoprotection by HMOX1",
+        "pValue": "2.13e-03"
+      },
+      {
+        "name": "Heme signaling",
+        "pValue": "2.13e-03"
+      },
+      {
+        "name": "Transcriptional activation of mitochondrial biogenesis",
+        "pValue": "2.13e-03"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7385,7 +10345,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 35,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "6.32e-06"
+      },
+      {
+        "name": "Interleukin-1 processing",
+        "pValue": "1.30e-03"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.30e-03"
+      },
+      {
+        "name": "ATF4 activates genes in response to endoplasmic reticulum  stress",
+        "pValue": "3.44e-03"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "3.44e-03"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7414,7 +10397,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 255,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.12e-13"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "3.04e-12"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "8.23e-11"
+      },
+      {
+        "name": "FOXO-mediated transcription",
+        "pValue": "2.90e-10"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "6.07e-10"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7436,7 +10442,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 58,
+    "topPathways": [
+      {
+        "name": "Prednisone ADME",
+        "pValue": "6.55e-04"
+      },
+      {
+        "name": "Heme signaling",
+        "pValue": "1.15e-03"
+      },
+      {
+        "name": "Metabolism of lipids",
+        "pValue": "1.56e-03"
+      },
+      {
+        "name": "Cytoprotection by HMOX1",
+        "pValue": "1.56e-03"
+      },
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "1.79e-03"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7458,7 +10487,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 27,
+    "topPathways": [
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation",
+        "pValue": "2.02e-03"
+      },
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation by EBF2",
+        "pValue": "2.02e-03"
+      },
+      {
+        "name": "Adipogenesis",
+        "pValue": "8.41e-03"
+      },
+      {
+        "name": "PPARA activates gene expression",
+        "pValue": "8.41e-03"
+      },
+      {
+        "name": "Regulation of lipid metabolism by PPARalpha",
+        "pValue": "8.41e-03"
+      }
+    ]
   },
   {
     "eNumber": "E570",
@@ -7480,7 +10532,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 51,
+    "topPathways": [
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation",
+        "pValue": "1.40e-03"
+      },
+      {
+        "name": "Transcriptional regulation of brown and beige adipocyte differentiation by EBF2",
+        "pValue": "1.40e-03"
+      },
+      {
+        "name": "Cytoprotection by HMOX1",
+        "pValue": "2.13e-03"
+      },
+      {
+        "name": "Heme signaling",
+        "pValue": "2.13e-03"
+      },
+      {
+        "name": "Transcriptional activation of mitochondrial biogenesis",
+        "pValue": "2.13e-03"
+      }
+    ]
   },
   {
     "eNumber": "E572",
@@ -7544,7 +10619,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 50,
+    "topPathways": [
+      {
+        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "pValue": "1.03e-03"
+      },
+      {
+        "name": "Metallothioneins bind metals",
+        "pValue": "1.03e-03"
+      },
+      {
+        "name": "Response to metal ions",
+        "pValue": "1.03e-03"
+      },
+      {
+        "name": "Caspase activation via extrinsic apoptotic signalling pathway",
+        "pValue": "2.53e-03"
+      },
+      {
+        "name": "Apoptotic cleavage of cellular proteins",
+        "pValue": "4.48e-03"
+      }
+    ]
   },
   {
     "eNumber": "E575",
@@ -7757,7 +10855,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 33,
+    "topPathways": [
+      {
+        "name": "SUMOylation of intracellular receptors",
+        "pValue": "7.44e-04"
+      },
+      {
+        "name": "Nuclear Receptor transcription pathway",
+        "pValue": "1.10e-03"
+      },
+      {
+        "name": "Transcriptional regulation by RUNX2",
+        "pValue": "6.17e-03"
+      },
+      {
+        "name": "SUMO E3 ligases SUMOylate target proteins",
+        "pValue": "8.42e-03"
+      },
+      {
+        "name": "SUMOylation",
+        "pValue": "8.42e-03"
+      }
+    ]
   },
   {
     "eNumber": "E605",
@@ -7812,7 +10933,30 @@
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 112 (2017)",
     "iarcNote": "An agricultural pesticide, not an intentionally added food additive — may appear here as a residue entry.",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 34,
+    "topPathways": [
+      {
+        "name": "Xenobiotics",
+        "pValue": "3.98e-12"
+      },
+      {
+        "name": "CYP2E1 reactions",
+        "pValue": "1.09e-06"
+      },
+      {
+        "name": "Metallothioneins bind metals",
+        "pValue": "1.09e-06"
+      },
+      {
+        "name": "Cytochrome P450 - arranged by substrate type",
+        "pValue": "1.09e-06"
+      },
+      {
+        "name": "Biosynthesis of maresin-like SPMs",
+        "pValue": "2.87e-06"
+      }
+    ]
   },
   {
     "eNumber": "E621",
@@ -7843,7 +10987,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1987 (31st meeting)."
+    "adiCitation": "JECFA, 1987 (31st meeting).",
+    "pathwayCount": 39,
+    "topPathways": [
+      {
+        "name": "Erythropoietin activates STAT5",
+        "pValue": "3.99e-04"
+      },
+      {
+        "name": "Erythropoietin activates Phospholipase C gamma (PLCG)",
+        "pValue": "3.99e-04"
+      },
+      {
+        "name": "Erythropoietin activates RAS",
+        "pValue": "6.25e-04"
+      },
+      {
+        "name": "Erythropoietin activates Phosphoinositide-3-kinase (PI3K)",
+        "pValue": "6.25e-04"
+      },
+      {
+        "name": "Signaling by Erythropoietin",
+        "pValue": "1.91e-03"
+      }
+    ]
   },
   {
     "eNumber": "E622",
@@ -7908,7 +11075,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 10,
+    "topPathways": [
+      {
+        "name": "Asparagine N-linked glycosylation",
+        "pValue": "9.77e-03"
+      },
+      {
+        "name": "GDP-fucose biosynthesis",
+        "pValue": "9.77e-03"
+      },
+      {
+        "name": "Reactions specific to the complex N-glycan synthesis pathway",
+        "pValue": "1.08e-02"
+      },
+      {
+        "name": "N-glycan antennae elongation in the medial/trans-Golgi",
+        "pValue": "2.11e-02"
+      },
+      {
+        "name": "Maturation of spike protein",
+        "pValue": "2.41e-02"
+      }
+    ]
   },
   {
     "eNumber": "E627",
@@ -7950,7 +11140,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 17,
+    "topPathways": [
+      {
+        "name": "Advanced glycosylation endproduct receptor signaling",
+        "pValue": "3.66e-02"
+      },
+      {
+        "name": "Azathioprine ADME",
+        "pValue": "3.66e-02"
+      },
+      {
+        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
+        "pValue": "3.66e-02"
+      },
+      {
+        "name": "Cell recruitment (pro-inflammatory response)",
+        "pValue": "3.66e-02"
+      },
+      {
+        "name": "Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models",
+        "pValue": "3.66e-02"
+      }
+    ]
   },
   {
     "eNumber": "E631",
@@ -8057,7 +11270,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 40,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "9.33e-07"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.89e-06"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "4.61e-06"
+      },
+      {
+        "name": "Signal Transduction",
+        "pValue": "1.18e-04"
+      },
+      {
+        "name": "Apoptotic cleavage of cell adhesion  proteins",
+        "pValue": "2.76e-04"
+      }
+    ]
   },
   {
     "eNumber": "E639",
@@ -8099,7 +11335,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 5,
+    "topPathways": [
+      {
+        "name": "B-WICH complex positively regulates rRNA expression",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Positive epigenetic regulation of rRNA expression",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Transcriptional regulation of granulopoiesis",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Epigenetic regulation of gene expression",
+        "pValue": "4.56e-02"
+      }
+    ]
   },
   {
     "eNumber": "E639",
@@ -8120,7 +11379,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 5,
+    "topPathways": [
+      {
+        "name": "B-WICH complex positively regulates rRNA expression",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Positive epigenetic regulation of rRNA expression",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Transcriptional regulation of granulopoiesis",
+        "pValue": "2.35e-02"
+      },
+      {
+        "name": "Epigenetic regulation of gene expression",
+        "pValue": "4.56e-02"
+      }
+    ]
   },
   {
     "eNumber": "E640(i)",
@@ -8141,7 +11423,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 5,
+    "topPathways": [
+      {
+        "name": "RUNX1 regulates expression of components of tight junctions",
+        "pValue": "1.29e-03"
+      },
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperone genes",
+        "pValue": "2.31e-03"
+      },
+      {
+        "name": "ATF6 (ATF6-alpha) activates chaperones",
+        "pValue": "2.35e-03"
+      },
+      {
+        "name": "PERK regulates gene expression",
+        "pValue": "1.57e-02"
+      },
+      {
+        "name": "Defective SLC2A1 causes GLUT1 deficiency syndrome 1 (GLUT1DS1)",
+        "pValue": "2.38e-02"
+      }
+    ]
   },
   {
     "eNumber": "E641",
@@ -8162,7 +11467,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 11,
+    "topPathways": [
+      {
+        "name": "Amino acid transport across the plasma membrane",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "Basigin interactions",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "SLC-mediated transport of amino acids",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "Cell surface interactions at the vascular wall",
+        "pValue": "1.09e-03"
+      },
+      {
+        "name": "Defective SLC7A7 causes lysinuric protein intolerance (LPI)",
+        "pValue": "1.09e-03"
+      }
+    ]
   },
   {
     "eNumber": "E641",
@@ -8183,7 +11511,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 11,
+    "topPathways": [
+      {
+        "name": "Amino acid transport across the plasma membrane",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "Basigin interactions",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "SLC-mediated transport of amino acids",
+        "pValue": "4.06e-05"
+      },
+      {
+        "name": "Cell surface interactions at the vascular wall",
+        "pValue": "1.09e-03"
+      },
+      {
+        "name": "Defective SLC7A7 causes lysinuric protein intolerance (LPI)",
+        "pValue": "1.09e-03"
+      }
+    ]
   },
   {
     "eNumber": "E650",
@@ -8205,7 +11556,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 138,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "5.29e-20"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "1.94e-15"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.04e-07"
+      },
+      {
+        "name": "Metallothioneins bind metals",
+        "pValue": "2.27e-07"
+      },
+      {
+        "name": "Cellular response to heat stress",
+        "pValue": "6.77e-07"
+      }
+    ]
   },
   {
     "eNumber": "E710",
@@ -8301,7 +11675,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 153,
+    "topPathways": [
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.49e-04"
+      },
+      {
+        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
+        "pValue": "5.39e-04"
+      },
+      {
+        "name": "MAPK targets/ Nuclear events mediated by MAP kinases",
+        "pValue": "9.97e-04"
+      },
+      {
+        "name": "Activation of the AP-1 family of transcription factors",
+        "pValue": "9.97e-04"
+      },
+      {
+        "name": "ERKs are inactivated",
+        "pValue": "1.49e-03"
+      }
+    ]
   },
   {
     "eNumber": "E914",
@@ -8388,7 +11785,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 58,
+    "topPathways": [
+      {
+        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Cysteine formation from homocysteine",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.19e-03"
+      }
+    ]
   },
   {
     "eNumber": "E920",
@@ -8409,7 +11829,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 58,
+    "topPathways": [
+      {
+        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Cysteine formation from homocysteine",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "4.31e-04"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.19e-03"
+      }
+    ]
   },
   {
     "eNumber": "E920",
@@ -8498,7 +11941,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 16,
+    "topPathways": [
+      {
+        "name": "Amino acid transport across the plasma membrane",
+        "pValue": "6.65e-10"
+      },
+      {
+        "name": "SLC-mediated transport of amino acids",
+        "pValue": "6.65e-10"
+      },
+      {
+        "name": "Basigin interactions",
+        "pValue": "3.13e-07"
+      },
+      {
+        "name": "Defective SLC3A1 causes cystinuria (CSNU)",
+        "pValue": "4.52e-07"
+      },
+      {
+        "name": "Defective SLC7A9 causes cystinuria (CSNU)",
+        "pValue": "4.52e-07"
+      }
+    ]
   },
   {
     "eNumber": "E922",
@@ -8520,7 +11986,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 21,
+    "topPathways": [
+      {
+        "name": "Metal sequestration by antimicrobial proteins",
+        "pValue": "5.74e-09"
+      },
+      {
+        "name": "Antimicrobial peptides",
+        "pValue": "1.79e-07"
+      },
+      {
+        "name": "Neutrophil degranulation",
+        "pValue": "9.35e-05"
+      },
+      {
+        "name": "Amyloid fiber formation",
+        "pValue": "5.04e-04"
+      },
+      {
+        "name": "HDL assembly",
+        "pValue": "1.08e-03"
+      }
+    ]
   },
   {
     "eNumber": "E923",
@@ -8575,7 +12064,30 @@
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "Sufficient evidence in animal studies; no adequate human data.",
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 197,
+    "topPathways": [
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "8.23e-09"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "8.23e-09"
+      },
+      {
+        "name": "Cellular response to chemical stress",
+        "pValue": "8.23e-09"
+      },
+      {
+        "name": "Transcriptional Regulation by TP53",
+        "pValue": "6.67e-08"
+      },
+      {
+        "name": "TP53 Regulates Transcription of Genes Involved in G2 Cell Cycle Arrest",
+        "pValue": "1.14e-07"
+      }
+    ]
   },
   {
     "eNumber": "E925",
@@ -8597,7 +12109,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 13,
+    "topPathways": [
+      {
+        "name": "SLC-mediated transport of inorganic anions",
+        "pValue": "3.00e-05"
+      },
+      {
+        "name": "Transport of small molecules",
+        "pValue": "2.46e-04"
+      },
+      {
+        "name": "SLC-mediated transmembrane transport",
+        "pValue": "1.16e-03"
+      },
+      {
+        "name": "Bicarbonate transporters",
+        "pValue": "2.71e-03"
+      },
+      {
+        "name": "Inorganic anion exchange by SLC26 transporters",
+        "pValue": "2.71e-03"
+      }
+    ]
   },
   {
     "eNumber": "E925",
@@ -8622,7 +12157,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 44,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "3.26e-05"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "5.43e-05"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.93e-04"
+      },
+      {
+        "name": "Cellular responses to stress",
+        "pValue": "1.93e-04"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "1.93e-04"
+      }
+    ]
   },
   {
     "eNumber": "E926",
@@ -8670,7 +12228,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 64,
+    "topPathways": [
+      {
+        "name": "Drug-mediated inhibition of CDK4/CDK6 activity",
+        "pValue": "2.66e-03"
+      },
+      {
+        "name": "PTK6 Regulates Cell Cycle",
+        "pValue": "2.66e-03"
+      },
+      {
+        "name": "Cytoprotection by HMOX1",
+        "pValue": "4.11e-03"
+      },
+      {
+        "name": "Heme degradation",
+        "pValue": "5.34e-03"
+      },
+      {
+        "name": "Passive transport by Aquaporins",
+        "pValue": "5.34e-03"
+      }
+    ]
   },
   {
     "eNumber": "E927a",
@@ -8722,7 +12303,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 73,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "6.14e-07"
+      },
+      {
+        "name": "Senescence-Associated Secretory Phenotype (SASP)",
+        "pValue": "6.14e-07"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "6.14e-07"
+      },
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "1.20e-06"
+      },
+      {
+        "name": "Cellular Senescence",
+        "pValue": "6.09e-06"
+      }
+    ]
   },
   {
     "eNumber": "E930",
@@ -8830,7 +12434,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 183,
+    "topPathways": [
+      {
+        "name": "Interleukin-10 signaling",
+        "pValue": "6.04e-11"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.16e-09"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "1.58e-07"
+      },
+      {
+        "name": "Senescence-Associated Secretory Phenotype (SASP)",
+        "pValue": "3.69e-05"
+      },
+      {
+        "name": "Chemokine receptors bind chemokines",
+        "pValue": "8.08e-05"
+      }
+    ]
   },
   {
     "eNumber": "E942",
@@ -8856,7 +12483,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 68,
+    "topPathways": [
+      {
+        "name": "Interleukin-6 family signaling",
+        "pValue": "1.01e-05"
+      },
+      {
+        "name": "Interleukin-6 signaling",
+        "pValue": "1.45e-04"
+      },
+      {
+        "name": "Interleukin-21 signaling",
+        "pValue": "1.45e-04"
+      },
+      {
+        "name": "Interleukin-27 signaling",
+        "pValue": "1.45e-04"
+      },
+      {
+        "name": "Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants",
+        "pValue": "1.45e-04"
+      }
+    ]
   },
   {
     "eNumber": "E943A",
@@ -8878,7 +12528,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 51,
+    "topPathways": [
+      {
+        "name": "Activation, translocation and oligomerization of BAX",
+        "pValue": "1.98e-02"
+      },
+      {
+        "name": "Fibronectin matrix formation",
+        "pValue": "1.98e-02"
+      },
+      {
+        "name": "Release of apoptotic factors from the mitochondria",
+        "pValue": "1.98e-02"
+      },
+      {
+        "name": "NTRK3 as a dependence receptor",
+        "pValue": "1.98e-02"
+      },
+      {
+        "name": "Integrin signaling",
+        "pValue": "2.05e-02"
+      }
+    ]
   },
   {
     "eNumber": "E943B",
@@ -9025,7 +12698,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 597,
+    "topPathways": [
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "6.57e-22"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "1.41e-18"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "2.93e-17"
+      },
+      {
+        "name": "Cellular responses to stimuli",
+        "pValue": "1.05e-16"
+      },
+      {
+        "name": "Signaling by Nuclear Receptors",
+        "pValue": "1.05e-16"
+      }
+    ]
   },
   {
     "eNumber": "E949",
@@ -9046,7 +12742,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 61,
+    "topPathways": [
+      {
+        "name": "FOXO-mediated transcription",
+        "pValue": "1.31e-05"
+      },
+      {
+        "name": "Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models",
+        "pValue": "1.81e-05"
+      },
+      {
+        "name": "Neurodegenerative Diseases",
+        "pValue": "1.81e-05"
+      },
+      {
+        "name": "Defective Intrinsic Pathway for Apoptosis",
+        "pValue": "2.06e-05"
+      },
+      {
+        "name": "FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes",
+        "pValue": "3.30e-05"
+      }
+    ]
   },
   {
     "eNumber": "E951",
@@ -9079,7 +12798,30 @@
     "adiCitation": "JECFA, most recently reaffirmed 2023 — unchanged even after IARC's parallel 2023 hazard classification (see IARC card above).",
     "noael": "4,000 mg/kg bw/day (chronic animal toxicity studies)",
     "criticalEffect": "The ADI is this NOAEL divided by the standard 100-fold safety factor. Not a genotoxicity or cancer concern in EFSA's assessment — IARC's parallel hazard classification is a separate judgment (see IARC card above).",
-    "noaelCitation": "EFSA, 2013 re-evaluation."
+    "noaelCitation": "EFSA, 2013 re-evaluation.",
+    "pathwayCount": 203,
+    "topPathways": [
+      {
+        "name": "Signal Transduction",
+        "pValue": "2.12e-11"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.61e-08"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "2.66e-07"
+      },
+      {
+        "name": "Transcriptional and post-translational regulation of MITF-M expression and activity",
+        "pValue": "1.40e-06"
+      },
+      {
+        "name": "Cytokine Signaling in Immune system",
+        "pValue": "6.83e-06"
+      }
+    ]
   },
   {
     "eNumber": "E952",
@@ -9124,7 +12866,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts.",
+    "pathwayCount": 74,
+    "topPathways": [
+      {
+        "name": "Class C/3 (Metabotropic glutamate/pheromone receptors)",
+        "pValue": "6.02e-03"
+      },
+      {
+        "name": "Sensory perception of sweet, bitter, and umami (glutamate) taste",
+        "pValue": "6.02e-03"
+      },
+      {
+        "name": "Sensory perception of taste",
+        "pValue": "6.02e-03"
+      },
+      {
+        "name": "Activated point mutants of FGFR2",
+        "pValue": "2.20e-02"
+      },
+      {
+        "name": "FGFR1c ligand binding and activation",
+        "pValue": "2.20e-02"
+      }
+    ]
   },
   {
     "eNumber": "E952",
@@ -9246,7 +13011,30 @@
     "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts. (Corrected — this entry previously showed 9.0 mg/kg bw/day, which doesn't match the published group ADI.)",
     "noael": null,
     "criticalEffect": "Historically based on bladder tumors seen in male rats after lifetime high-dose exposure — but this is now understood to be a rat-specific mechanism (microscopic urinary crystals forming only in high-sodium, high-pH rat urine), not relevant to humans. This is the same reasoning behind IARC's downgrade from Group 2B to Group 3 (see IARC card above).",
-    "noaelCitation": "IARC (1999 re-evaluation); OEHHA/EPA review, 1994."
+    "noaelCitation": "IARC (1999 re-evaluation); OEHHA/EPA review, 1994.",
+    "pathwayCount": 5,
+    "topPathways": [
+      {
+        "name": "Class C/3 (Metabotropic glutamate/pheromone receptors)",
+        "pValue": "4.06e-02"
+      },
+      {
+        "name": "Reversible hydration of carbon dioxide",
+        "pValue": "4.06e-02"
+      },
+      {
+        "name": "Sensory perception of sweet, bitter, and umami (glutamate) taste",
+        "pValue": "4.06e-02"
+      },
+      {
+        "name": "Sensory perception of taste",
+        "pValue": "4.06e-02"
+      },
+      {
+        "name": "TRP channels",
+        "pValue": "4.06e-02"
+      }
+    ]
   },
   {
     "eNumber": "E954",
@@ -9292,7 +13080,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1990 (37th meeting)."
+    "adiCitation": "JECFA, 1990 (37th meeting).",
+    "pathwayCount": 8,
+    "topPathways": [
+      {
+        "name": "Class C/3 (Metabotropic glutamate/pheromone receptors)",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "Sensory perception of sweet, bitter, and umami (glutamate) taste",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "Sensory perception of taste",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "G alpha (i) signalling events",
+        "pValue": "1.97e-03"
+      },
+      {
+        "name": "GPCR ligand binding",
+        "pValue": "3.45e-03"
+      }
+    ]
   },
   {
     "eNumber": "E956",
@@ -9357,7 +13168,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 245,
+    "topPathways": [
+      {
+        "name": "Signal Transduction",
+        "pValue": "3.55e-08"
+      },
+      {
+        "name": "Intrinsic Pathway for Apoptosis",
+        "pValue": "5.16e-08"
+      },
+      {
+        "name": "Signaling by Interleukins",
+        "pValue": "9.60e-08"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.40e-07"
+      },
+      {
+        "name": "Transcriptional regulation by RUNX3",
+        "pValue": "1.18e-06"
+      }
+    ]
   },
   {
     "eNumber": "E960A",
@@ -9401,7 +13235,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, most recently reaffirmed 2026 (102nd meeting) — group ADI for all steviol glycosides."
+    "adiCitation": "JECFA, most recently reaffirmed 2026 (102nd meeting) — group ADI for all steviol glycosides.",
+    "pathwayCount": 69,
+    "topPathways": [
+      {
+        "name": "Signal Transduction",
+        "pValue": "1.00e-05"
+      },
+      {
+        "name": "Interleukin-4 and Interleukin-13 signaling",
+        "pValue": "1.53e-04"
+      },
+      {
+        "name": "Peptide ligand-binding receptors",
+        "pValue": "1.53e-04"
+      },
+      {
+        "name": "Biosynthesis of DPAn-3 SPMs",
+        "pValue": "9.46e-04"
+      },
+      {
+        "name": "GPCR ligand binding",
+        "pValue": "9.46e-04"
+      }
+    ]
   },
   {
     "eNumber": "E961",
@@ -9422,7 +13279,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA / FSANZ. (Corrected — this entry previously showed two conflicting figures, \"10.0 || 2.0 mg/kg bw/day\", from a data pipeline merge issue.)"
+    "adiCitation": "JECFA / FSANZ. (Corrected — this entry previously showed two conflicting figures, \"10.0 || 2.0 mg/kg bw/day\", from a data pipeline merge issue.)",
+    "pathwayCount": 8,
+    "topPathways": [
+      {
+        "name": "Class C/3 (Metabotropic glutamate/pheromone receptors)",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "Sensory perception of sweet, bitter, and umami (glutamate) taste",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "Sensory perception of taste",
+        "pValue": "5.90e-05"
+      },
+      {
+        "name": "G alpha (i) signalling events",
+        "pValue": "1.97e-03"
+      },
+      {
+        "name": "GPCR ligand binding",
+        "pValue": "3.45e-03"
+      }
+    ]
   },
   {
     "eNumber": "E965",
@@ -9506,7 +13386,30 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": null,
+    "pathwayCount": 13,
+    "topPathways": [
+      {
+        "name": "Activation of caspases through apoptosome-mediated cleavage",
+        "pValue": "9.39e-03"
+      },
+      {
+        "name": "Melanin biosynthesis",
+        "pValue": "9.39e-03"
+      },
+      {
+        "name": "NFE2L2 regulating ER-stress associated genes",
+        "pValue": "9.39e-03"
+      },
+      {
+        "name": "SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes",
+        "pValue": "9.39e-03"
+      },
+      {
+        "name": "SMAC (DIABLO) binds to IAPs",
+        "pValue": "9.39e-03"
+      }
+    ]
   },
   {
     "eNumber": "E968",
