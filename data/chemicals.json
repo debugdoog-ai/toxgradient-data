@@ -24,7 +24,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1000",
@@ -54,7 +55,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1001(v)",
@@ -78,7 +80,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E101(i)",
@@ -98,11 +101,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": "0.5 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "Not specified — evaluated and found to need no numerical limit at normal use levels",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 2021 (92nd meeting) — withdrew the earlier 1998 group ADI of 0–0.5 mg/kg bw. (Corrected — this entry previously showed the withdrawn 0.5 mg/kg bw/day figure as if current.)"
   },
   {
     "eNumber": "E103",
@@ -125,7 +129,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E104",
@@ -151,7 +156,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E104",
@@ -171,7 +177,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E106",
@@ -191,7 +198,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E110",
@@ -212,7 +220,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1102",
@@ -235,7 +244,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1105",
@@ -260,7 +270,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E111",
@@ -288,7 +299,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E111",
@@ -308,7 +320,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E120",
@@ -329,7 +342,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E120",
@@ -350,7 +364,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E120",
@@ -370,7 +385,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E121",
@@ -393,7 +409,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E122",
@@ -413,7 +430,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E123",
@@ -441,7 +459,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E124",
@@ -461,7 +480,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E125",
@@ -481,7 +501,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E125",
@@ -501,7 +522,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E125",
@@ -521,7 +543,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E127",
@@ -554,7 +577,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E127",
@@ -587,7 +611,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E128",
@@ -607,7 +632,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E129",
@@ -635,7 +661,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E130",
@@ -655,7 +682,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E131",
@@ -675,7 +703,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E131",
@@ -695,7 +724,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E132",
@@ -715,7 +745,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E132",
@@ -735,7 +766,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E133",
@@ -763,7 +795,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E140(i)",
@@ -788,7 +821,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E141(i)",
@@ -808,7 +842,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E142",
@@ -828,7 +863,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E143",
@@ -861,7 +897,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E150",
@@ -883,7 +920,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1504",
@@ -906,7 +944,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1505",
@@ -926,7 +965,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E151",
@@ -946,7 +986,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1510",
@@ -1011,7 +1052,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1517",
@@ -1031,7 +1073,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1518",
@@ -1051,7 +1094,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1519",
@@ -1071,7 +1115,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1519",
@@ -1101,7 +1146,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E152",
@@ -1129,7 +1175,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1520",
@@ -1149,7 +1196,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E1520",
@@ -1178,7 +1226,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E154",
@@ -1198,7 +1247,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E155",
@@ -1218,7 +1268,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E160E",
@@ -1238,7 +1289,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E160a(i)",
@@ -1263,7 +1315,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E160b(ii)",
@@ -1283,7 +1336,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E160c",
@@ -1303,7 +1357,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E161I",
@@ -1323,7 +1378,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E161g",
@@ -1346,7 +1402,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E161j",
@@ -1366,7 +1423,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E163c",
@@ -1386,7 +1444,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E163c",
@@ -1406,7 +1465,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E164",
@@ -1426,7 +1486,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E164",
@@ -1446,7 +1507,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E164",
@@ -1466,7 +1528,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E164",
@@ -1486,7 +1549,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E170(i)",
@@ -1514,7 +1578,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E171",
@@ -1538,7 +1603,8 @@
     "adiPopulation": null,
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 93 (2010)",
-    "iarcNote": "Based on occupational inhalation exposure to titanium dioxide dust, not on dietary ingestion of E171. (The EU's 2022 ban of E171 in food was a separate EFSA decision, over possible genotoxicity concerns.)"
+    "iarcNote": "Based on occupational inhalation exposure to titanium dioxide dust, not on dietary ingestion of E171. (The EU's 2022 ban of E171 in food was a separate EFSA decision, over possible genotoxicity concerns.)",
+    "adiCitation": null
   },
   {
     "eNumber": "E172",
@@ -1558,7 +1624,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E172(ii)",
@@ -1578,7 +1645,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E173",
@@ -1609,7 +1677,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E174",
@@ -1640,7 +1709,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E174",
@@ -1666,7 +1736,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E175",
@@ -1697,7 +1768,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E180",
@@ -1717,7 +1789,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E180",
@@ -1739,7 +1812,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E180",
@@ -1761,7 +1835,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E200",
@@ -1789,11 +1864,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–25 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 (17th meeting) — group ADI as the sum of sorbic acid and its calcium, potassium and sodium salts, expressed as sorbic acid."
   },
   {
     "eNumber": "E201",
@@ -1812,11 +1888,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–25 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 (17th meeting) — group ADI as the sum of sorbic acid and its calcium, potassium and sodium salts, expressed as sorbic acid."
   },
   {
     "eNumber": "E202",
@@ -1833,11 +1910,12 @@
       "PubChem",
       "EFSA OpenFoodTox"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–25 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 (17th meeting) — group ADI as the sum of sorbic acid and its calcium, potassium and sodium salts, expressed as sorbic acid."
   },
   {
     "eNumber": "E203",
@@ -1853,11 +1931,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–25 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 (17th meeting) — group ADI as the sum of sorbic acid and its calcium, potassium and sodium salts, expressed as sorbic acid."
   },
   {
     "eNumber": "E209",
@@ -1881,7 +1960,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E210",
@@ -1907,11 +1987,12 @@
       "CTD",
       "EFSA OpenFoodTox"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–20 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
   },
   {
     "eNumber": "E211",
@@ -1938,11 +2019,12 @@
       "CTD",
       "EFSA OpenFoodTox"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–20 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
   },
   {
     "eNumber": "E212",
@@ -1965,11 +2047,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–20 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
   },
   {
     "eNumber": "E214",
@@ -1996,7 +2079,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E216",
@@ -2026,7 +2110,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E218",
@@ -2065,7 +2150,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E218",
@@ -2094,7 +2180,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E220",
@@ -2122,11 +2209,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": "3",
     "iarcCitation": "Vol. 54 (1992)",
-    "iarcNote": "Evidence inadequate to classify either way."
+    "iarcNote": "Evidence inadequate to classify either way.",
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E221",
@@ -2148,11 +2236,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E222",
@@ -2171,11 +2260,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E223",
@@ -2196,11 +2286,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E224",
@@ -2221,11 +2312,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E225",
@@ -2251,7 +2343,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E225",
@@ -2273,11 +2366,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E228",
@@ -2293,11 +2387,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.7 mg/kg bw/day (as sulfur dioxide)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
   },
   {
     "eNumber": "E230",
@@ -2326,7 +2421,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E231",
@@ -2358,7 +2454,8 @@
     "adiPopulation": null,
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "Evidence inadequate to classify either way."
+    "iarcNote": "Evidence inadequate to classify either way.",
+    "adiCitation": null
   },
   {
     "eNumber": "E232",
@@ -2385,7 +2482,8 @@
     "adiPopulation": null,
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "The sodium salt is classified separately from the free acid (E231, Group 3) and carries a different evaluation."
+    "iarcNote": "The sodium salt is classified separately from the free acid (E231, Group 3) and carries a different evaluation.",
+    "adiCitation": null
   },
   {
     "eNumber": "E233",
@@ -2417,7 +2515,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E234",
@@ -2437,7 +2536,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E235",
@@ -2461,7 +2561,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E236",
@@ -2481,7 +2582,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E237",
@@ -2501,7 +2603,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E239",
@@ -2528,7 +2631,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E240",
@@ -2599,7 +2703,8 @@
     "adiPopulation": null,
     "iarcGroup": "1",
     "iarcCitation": "Vol. 88 / 100F (2012)",
-    "iarcNote": "Sufficient evidence in both humans and animals — IARC's highest-certainty category."
+    "iarcNote": "Sufficient evidence in both humans and animals — IARC's highest-certainty category.",
+    "adiCitation": null
   },
   {
     "eNumber": "E242",
@@ -2623,7 +2728,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E249",
@@ -2643,11 +2749,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.07 mg/kg bw/day (as nitrite ion)",
+    "adiPopulation": "general population except infants under 3 months",
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
-    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context."
+    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
+    "adiCitation": "JECFA, 2002 (59th meeting)."
   },
   {
     "eNumber": "E250",
@@ -2670,11 +2777,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.07 mg/kg bw/day (as nitrite ion)",
+    "adiPopulation": "general population except infants under 3 months",
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
-    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context."
+    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
+    "adiCitation": "JECFA, 2002 (59th meeting)."
   },
   {
     "eNumber": "E251",
@@ -2701,11 +2809,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–3.7 mg/kg bw/day (as nitrate ion; ~0–5 mg/kg bw/day as sodium nitrate)",
+    "adiPopulation": "general population",
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
-    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context."
+    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
+    "adiCitation": "JECFA, 1995 (44th meeting)."
   },
   {
     "eNumber": "E252",
@@ -2728,11 +2837,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–3.7 mg/kg bw/day (as nitrate ion; ~0–5 mg/kg bw/day as sodium nitrate)",
+    "adiPopulation": "general population",
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
-    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context."
+    "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
+    "adiCitation": "JECFA, 1995 (44th meeting)."
   },
   {
     "eNumber": "E260",
@@ -2759,7 +2869,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E261",
@@ -2783,7 +2894,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E262(i)",
@@ -2803,7 +2915,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E262(ii)",
@@ -2823,7 +2936,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E263",
@@ -2847,7 +2961,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E264",
@@ -2871,7 +2986,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E265",
@@ -2894,7 +3010,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E266",
@@ -2914,7 +3031,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E266",
@@ -2934,7 +3052,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E266",
@@ -2954,7 +3073,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E266",
@@ -2974,7 +3094,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E266",
@@ -2994,7 +3115,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E270",
@@ -3018,7 +3140,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E270",
@@ -3048,7 +3171,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E270",
@@ -3072,7 +3196,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E280",
@@ -3095,11 +3220,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
   },
   {
     "eNumber": "E281",
@@ -3119,11 +3245,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
   },
   {
     "eNumber": "E282",
@@ -3144,11 +3271,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 group ADI for propionic acid and its calcium, potassium and sodium salts, maintained at the 49th meeting (1997)."
   },
   {
     "eNumber": "E284",
@@ -3178,7 +3306,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E290",
@@ -3198,7 +3327,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E296",
@@ -3221,7 +3351,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E296",
@@ -3247,7 +3378,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E296",
@@ -3272,7 +3404,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E297",
@@ -3292,7 +3425,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E300",
@@ -3323,7 +3457,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E301",
@@ -3343,7 +3478,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E304(i)",
@@ -3363,7 +3499,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E304(ii)",
@@ -3383,7 +3520,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E307",
@@ -3421,7 +3559,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E307c",
@@ -3460,7 +3599,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E309",
@@ -3480,7 +3620,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E310",
@@ -3509,11 +3650,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–2.5 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA / WHO Food Additives Series 21."
   },
   {
     "eNumber": "E311",
@@ -3537,11 +3679,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated — evidence was insufficient to set one",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA / WHO Food Additives Series 21."
   },
   {
     "eNumber": "E312",
@@ -3567,11 +3710,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated — evidence was insufficient to set one",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA / WHO Food Additives Series 21."
   },
   {
     "eNumber": "E313",
@@ -3591,7 +3735,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E315",
@@ -3615,7 +3760,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E316",
@@ -3635,7 +3781,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E319",
@@ -3675,7 +3822,8 @@
     "adiPopulation": null,
     "iarcGroup": "3",
     "iarcCitation": "Vol. 71 (1999)",
-    "iarcNote": "Evidence inadequate to classify either way."
+    "iarcNote": "Evidence inadequate to classify either way.",
+    "adiCitation": null
   },
   {
     "eNumber": "E319",
@@ -3699,11 +3847,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": "0.7 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "0–0.2 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA / WHO Food Additives Series 21. (Corrected — this entry previously showed 0.7 mg/kg bw/day, which doesn't match any published JECFA figure for TBHQ.)"
   },
   {
     "eNumber": "E320",
@@ -3739,11 +3888,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.5 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 40 (1986)",
-    "iarcNote": "Based on forestomach tumors in rodents at high doses; IARC's own later mechanistic review found this tumor pathway may not be relevant to humans, though the classification itself hasn't been formally revoked."
+    "iarcNote": "Based on forestomach tumors in rodents at high doses; IARC's own later mechanistic review found this tumor pathway may not be relevant to humans, though the classification itself hasn't been formally revoked.",
+    "adiCitation": "JECFA, 1988 (33rd meeting) — as BHA alone or combined with BHT."
   },
   {
     "eNumber": "E321",
@@ -3783,11 +3933,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.3 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "3",
     "iarcCitation": "Vol. 40 (1987)",
-    "iarcNote": "Evidence inadequate to classify either way — not the same as a finding of safety."
+    "iarcNote": "Evidence inadequate to classify either way — not the same as a finding of safety.",
+    "adiCitation": "JECFA, 1996."
   },
   {
     "eNumber": "E322a",
@@ -3808,7 +3959,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E324",
@@ -3839,7 +3991,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E325",
@@ -3859,7 +4012,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E327",
@@ -3882,7 +4036,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E330",
@@ -3907,7 +4062,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E330",
@@ -3931,7 +4087,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E330",
@@ -3955,7 +4112,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E331",
@@ -3981,7 +4139,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E331(ii)",
@@ -4001,7 +4160,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E332(ii)",
@@ -4021,7 +4181,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E333",
@@ -4041,7 +4202,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E334",
@@ -4066,7 +4228,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E334",
@@ -4091,7 +4254,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E334",
@@ -4116,7 +4280,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E335(i)",
@@ -4136,7 +4301,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E335(ii)",
@@ -4156,7 +4322,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E336",
@@ -4176,7 +4343,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E336",
@@ -4196,7 +4364,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E336(i)",
@@ -4221,7 +4390,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E337",
@@ -4241,7 +4411,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E337",
@@ -4261,7 +4432,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E337",
@@ -4286,7 +4458,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E337",
@@ -4306,7 +4479,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E338",
@@ -4330,7 +4504,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E339",
@@ -4386,7 +4561,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E339(i)",
@@ -4406,7 +4582,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E339(ii)",
@@ -4429,7 +4606,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E339(iii)",
@@ -4454,7 +4632,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E340",
@@ -4474,7 +4653,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E340",
@@ -4500,7 +4680,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E340(ii)",
@@ -4524,7 +4705,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E341",
@@ -4544,7 +4726,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E341(i)",
@@ -4567,7 +4750,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E341(ii)",
@@ -4587,7 +4771,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E342",
@@ -4610,7 +4795,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E343(ii)",
@@ -4630,7 +4816,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E343(iii)",
@@ -4655,7 +4842,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E345",
@@ -4676,7 +4864,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E350(i)",
@@ -4700,7 +4889,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E352(i)",
@@ -4722,7 +4912,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E353",
@@ -4744,7 +4935,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E355",
@@ -4768,7 +4960,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E356",
@@ -4792,7 +4985,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E359",
@@ -4812,7 +5006,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E363",
@@ -4836,7 +5031,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E364(ii)",
@@ -4860,7 +5056,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E365",
@@ -4880,7 +5077,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E375",
@@ -4909,7 +5107,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E375",
@@ -4932,7 +5131,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E381",
@@ -4952,7 +5152,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E385",
@@ -4977,7 +5178,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E385",
@@ -5002,7 +5204,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E385",
@@ -5027,7 +5230,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E386",
@@ -5047,7 +5251,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E388",
@@ -5071,7 +5276,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E389",
@@ -5091,7 +5297,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E391",
@@ -5114,7 +5321,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E401",
@@ -5139,7 +5347,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E401",
@@ -5164,7 +5373,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E401",
@@ -5189,7 +5399,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E404",
@@ -5209,7 +5420,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E405",
@@ -5229,7 +5441,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E406",
@@ -5249,7 +5462,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E406",
@@ -5277,7 +5491,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E410",
@@ -5297,7 +5512,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E413",
@@ -5317,7 +5533,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E414",
@@ -5342,7 +5559,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E420",
@@ -5366,7 +5584,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E421",
@@ -5393,7 +5612,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E422",
@@ -5417,7 +5637,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E422",
@@ -5437,7 +5658,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E425(i)",
@@ -5457,7 +5679,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E444",
@@ -5478,7 +5701,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450",
@@ -5502,7 +5726,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(i)",
@@ -5526,7 +5751,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(ii)",
@@ -5549,7 +5775,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(iii)",
@@ -5573,7 +5800,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(v)",
@@ -5596,7 +5824,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(vi)",
@@ -5620,7 +5849,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(vi)",
@@ -5643,7 +5873,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E450(vii)",
@@ -5667,7 +5898,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E451(i)",
@@ -5691,7 +5923,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E451(ii)",
@@ -5711,7 +5944,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E452(i)",
@@ -5731,7 +5965,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E457",
@@ -5751,7 +5986,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E458",
@@ -5771,7 +6007,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E459",
@@ -5791,7 +6028,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E460",
@@ -5811,7 +6049,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E460(i)",
@@ -5831,7 +6070,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E461",
@@ -5851,7 +6091,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E461",
@@ -5871,7 +6112,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E462",
@@ -5891,7 +6133,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E464",
@@ -5911,7 +6154,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E464",
@@ -5931,7 +6175,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E466",
@@ -5951,7 +6196,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E466",
@@ -5971,7 +6217,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E466",
@@ -5991,7 +6238,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E470",
@@ -6014,7 +6262,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E470",
@@ -6034,7 +6283,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E470",
@@ -6054,7 +6304,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E470",
@@ -6079,7 +6330,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E471",
@@ -6099,7 +6351,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E471",
@@ -6119,7 +6372,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E487",
@@ -6144,7 +6398,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E490",
@@ -6172,7 +6427,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E491",
@@ -6192,7 +6448,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E493",
@@ -6212,7 +6469,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E494",
@@ -6232,7 +6490,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E500(i)",
@@ -6256,7 +6515,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E500(ii)",
@@ -6287,7 +6547,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E500(iii)",
@@ -6311,7 +6572,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E501(i)",
@@ -6337,7 +6599,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E501(ii)",
@@ -6357,7 +6620,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E503(i)",
@@ -6378,7 +6642,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E503(ii)",
@@ -6401,7 +6666,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E504",
@@ -6421,7 +6687,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E505",
@@ -6441,7 +6708,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E507",
@@ -6469,7 +6737,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E508",
@@ -6490,7 +6759,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E509",
@@ -6515,7 +6785,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E510",
@@ -6541,7 +6812,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E511",
@@ -6564,7 +6836,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E512",
@@ -6587,7 +6860,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E512",
@@ -6613,7 +6887,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E513",
@@ -6638,7 +6913,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E514",
@@ -6661,7 +6937,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E514(ii)",
@@ -6685,7 +6962,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E515",
@@ -6708,7 +6986,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E516",
@@ -6728,7 +7007,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E517",
@@ -6748,7 +7028,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E518",
@@ -6778,7 +7059,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E519",
@@ -6815,7 +7097,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E520",
@@ -6844,7 +7127,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E521",
@@ -6864,7 +7148,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E522",
@@ -6884,7 +7169,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E523",
@@ -6904,7 +7190,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E524",
@@ -6929,7 +7216,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E525",
@@ -6956,7 +7244,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E526",
@@ -6982,7 +7271,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E527",
@@ -7018,7 +7308,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E527",
@@ -7044,7 +7335,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E528",
@@ -7065,7 +7357,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E529",
@@ -7090,7 +7383,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E530",
@@ -7117,7 +7411,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E535",
@@ -7140,7 +7435,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E536",
@@ -7165,7 +7461,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E539",
@@ -7185,7 +7482,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E541",
@@ -7205,7 +7503,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E541",
@@ -7231,7 +7530,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E550",
@@ -7261,7 +7561,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E551",
@@ -7291,7 +7592,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E552",
@@ -7311,7 +7613,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E553(i)",
@@ -7331,7 +7634,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E553a(ii)",
@@ -7351,7 +7655,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E554",
@@ -7371,7 +7676,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E559",
@@ -7391,7 +7697,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7415,7 +7722,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7439,7 +7747,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7464,7 +7773,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7486,7 +7796,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7510,7 +7821,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7540,7 +7852,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7564,7 +7877,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7589,7 +7903,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E570",
@@ -7612,7 +7927,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E572",
@@ -7636,7 +7952,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E573",
@@ -7656,7 +7973,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E574",
@@ -7676,7 +7994,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E575",
@@ -7696,7 +8015,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E576",
@@ -7716,7 +8036,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E577",
@@ -7736,7 +8057,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E578",
@@ -7756,7 +8078,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E579",
@@ -7776,7 +8099,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E579",
@@ -7796,7 +8120,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E579",
@@ -7820,7 +8145,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E580",
@@ -7840,7 +8166,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E585",
@@ -7865,7 +8192,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E586",
@@ -7891,7 +8219,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E605",
@@ -7911,7 +8240,8 @@
     "adiPopulation": null,
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 112 (2017)",
-    "iarcNote": "Evaluated together with parathion; an agricultural pesticide, not an intentionally added food additive."
+    "iarcNote": "Evaluated together with parathion; an agricultural pesticide, not an intentionally added food additive.",
+    "adiCitation": null
   },
   {
     "eNumber": "E605",
@@ -7946,7 +8276,8 @@
     "adiPopulation": null,
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 112 (2017)",
-    "iarcNote": "An agricultural pesticide, not an intentionally added food additive — may appear here as a residue entry."
+    "iarcNote": "An agricultural pesticide, not an intentionally added food additive — may appear here as a residue entry.",
+    "adiCitation": null
   },
   {
     "eNumber": "E621",
@@ -7973,11 +8304,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified — evaluated and found to need no numerical limit at normal use levels",
+    "adiPopulation": "general population (group ADI also covers ammonium, calcium, magnesium and potassium glutamate salts)",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1987 (31st meeting)."
   },
   {
     "eNumber": "E622",
@@ -8000,7 +8332,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E624",
@@ -8020,7 +8353,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E626",
@@ -8044,7 +8378,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E627",
@@ -8064,7 +8399,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E630",
@@ -8084,7 +8420,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E631",
@@ -8104,7 +8441,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E635",
@@ -8124,7 +8462,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E636",
@@ -8150,7 +8489,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E636",
@@ -8175,7 +8515,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E637",
@@ -8198,7 +8539,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E639",
@@ -8218,7 +8560,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E639",
@@ -8238,7 +8581,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E639",
@@ -8258,7 +8602,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E640(i)",
@@ -8278,7 +8623,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E641",
@@ -8298,7 +8644,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E641",
@@ -8318,7 +8665,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E650",
@@ -8343,7 +8691,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E710",
@@ -8363,7 +8712,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E713",
@@ -8383,7 +8733,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E905c(i)",
@@ -8403,7 +8754,8 @@
     "adiPopulation": "consumers",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E914",
@@ -8435,7 +8787,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E914",
@@ -8455,7 +8808,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E917",
@@ -8479,7 +8833,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E919",
@@ -8499,7 +8854,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E920",
@@ -8523,7 +8879,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E920",
@@ -8547,7 +8904,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E920",
@@ -8570,7 +8928,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E920",
@@ -8593,7 +8952,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E921",
@@ -8617,7 +8977,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E921",
@@ -8642,7 +9003,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E922",
@@ -8669,7 +9031,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E923",
@@ -8696,7 +9059,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E924a",
@@ -8734,7 +9098,8 @@
     "adiPopulation": null,
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "Sufficient evidence in animal studies; no adequate human data."
+    "iarcNote": "Sufficient evidence in animal studies; no adequate human data.",
+    "adiCitation": null
   },
   {
     "eNumber": "E925",
@@ -8757,7 +9122,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E925",
@@ -8784,7 +9150,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E926",
@@ -8804,7 +9171,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E927B",
@@ -8830,7 +9198,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E927a",
@@ -8850,7 +9219,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E928",
@@ -8882,7 +9252,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E930",
@@ -8908,7 +9279,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E938",
@@ -8928,7 +9300,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E939",
@@ -8948,7 +9321,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E940",
@@ -8968,7 +9342,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E941",
@@ -8995,7 +9370,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E942",
@@ -9020,7 +9396,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E943A",
@@ -9044,7 +9421,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E943B",
@@ -9069,7 +9447,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E944",
@@ -9089,7 +9468,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E944",
@@ -9109,7 +9489,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E945",
@@ -9129,7 +9510,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E946",
@@ -9149,7 +9531,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E948",
@@ -9188,7 +9571,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E949",
@@ -9208,7 +9592,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E951",
@@ -9233,11 +9618,12 @@
       "CTD",
       "LactMed"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–40 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 134 (2024)",
-    "iarcNote": "Limited evidence for liver cancer in humans; IARC's most recent evaluation (2023/24)."
+    "iarcNote": "Limited evidence for liver cancer in humans; IARC's most recent evaluation (2023/24).",
+    "adiCitation": "JECFA, most recently reaffirmed 2023 — unchanged even after IARC's parallel 2023 hazard classification (see IARC card above)."
   },
   {
     "eNumber": "E952",
@@ -9257,11 +9643,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–11 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
   },
   {
     "eNumber": "E952",
@@ -9282,11 +9669,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–11 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
   },
   {
     "eNumber": "E952",
@@ -9302,11 +9690,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–11 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
   },
   {
     "eNumber": "E952",
@@ -9326,11 +9715,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–11 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
   },
   {
     "eNumber": "E952(ii)",
@@ -9350,11 +9740,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–11 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "FSANZ, citing the JECFA-established group ADI for cyclamic acid and its calcium/sodium salts."
   },
   {
     "eNumber": "E953",
@@ -9374,7 +9765,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E954",
@@ -9402,11 +9794,12 @@
       "CTD",
       "LactMed"
     ],
-    "adi": "9.0 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "0–5 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans."
+    "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans.",
+    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts. (Corrected — this entry previously showed 9.0 mg/kg bw/day, which doesn't match the published group ADI.)"
   },
   {
     "eNumber": "E954",
@@ -9422,11 +9815,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": "5.0 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "0–5 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans."
+    "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans.",
+    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts."
   },
   {
     "eNumber": "E955",
@@ -9443,11 +9837,12 @@
       "PubChem",
       "LactMed"
     ],
-    "adi": "15.0 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "0–15 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1990 (37th meeting)."
   },
   {
     "eNumber": "E956",
@@ -9467,7 +9862,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E957",
@@ -9490,7 +9886,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E958",
@@ -9511,7 +9908,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E960A",
@@ -9528,11 +9926,12 @@
       "PubChem",
       "LactMed"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–4 mg/kg bw/day (expressed as steviol equivalents)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, most recently reaffirmed 2026 (102nd meeting) — group ADI for all steviol glycosides."
   },
   {
     "eNumber": "E960a",
@@ -9554,11 +9953,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–4 mg/kg bw/day (expressed as steviol equivalents)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA, most recently reaffirmed 2026 (102nd meeting) — group ADI for all steviol glycosides."
   },
   {
     "eNumber": "E961",
@@ -9574,11 +9974,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": "10.0 mg/kg bw/day || 2.0 mg/kg bw/day",
-    "adiPopulation": "consumers || consumers",
+    "adi": "0–2 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "JECFA / FSANZ. (Corrected — this entry previously showed two conflicting figures, \"10.0 || 2.0 mg/kg bw/day\", from a data pipeline merge issue.)"
   },
   {
     "eNumber": "E965",
@@ -9598,7 +9999,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E965(ii)",
@@ -9618,7 +10020,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E966",
@@ -9638,7 +10041,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E967",
@@ -9658,7 +10062,8 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   },
   {
     "eNumber": "E968",
@@ -9678,11 +10083,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": "500.0 mg/kg bw/day",
-    "adiPopulation": "consumers",
+    "adi": "500 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": "EFSA, 2026 — set specifically to guard against the laxative effect of high intakes; JECFA's own historical evaluation found no numerical limit necessary at all."
   },
   {
     "eNumber": "E969",
@@ -9702,6 +10108,7 @@
     "adiPopulation": null,
     "iarcGroup": null,
     "iarcCitation": null,
-    "iarcNote": null
+    "iarcNote": null,
+    "adiCitation": null
   }
 ]
