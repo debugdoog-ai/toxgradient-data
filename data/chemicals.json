@@ -64,10 +64,7 @@
     "pubchemCid": 6900,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -114,9 +111,7 @@
     "pubchemCid": 72521,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -138,12 +133,7 @@
     "pubchemCid": 6731,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing cancer",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -229,9 +219,7 @@
     "pubchemCid": 64689,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -253,11 +241,7 @@
     "pubchemCid": 131750181,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -280,10 +264,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
       "Infertility, Male"
     ],
     "pregnancyNote": null,
@@ -394,9 +374,7 @@
     "pubchemCid": 22830,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing cancer"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -439,10 +417,7 @@
     "pubchemCid": 13506,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -776,7 +751,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye irritation",
       "Chemical and Drug Induced Liver Injury",
       "Kidney Diseases"
     ],
@@ -873,13 +847,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause genetic defects",
-      "Suspected of causing genetic defects",
-      "Suspected of causing cancer",
-      "Suspected of damaging the unborn child",
-      "Toxic if swallowed",
-      "Harmful if swallowed",
-      "Causes serious eye damage",
       "Neoplasms",
       "Ovarian Diseases",
       "Chemical and Drug Induced Liver Injury"
@@ -906,9 +873,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -929,9 +894,7 @@
     "pubchemCid": 8857,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -996,10 +959,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause genetic defects",
-      "May cause cancer",
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Breast Neoplasms",
       "Carcinoma, Hepatocellular",
       "Esophageal Neoplasms",
@@ -1125,10 +1084,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
       "Dermatitis, Irritant"
     ],
     "pregnancyNote": null,
@@ -1587,10 +1542,7 @@
     "pubchemCid": 26042,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing cancer",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -1687,8 +1639,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of damaging fertility",
-      "May cause an allergic skin reaction",
       "Chemical and Drug Induced Liver Injury",
       "Nephritis, Interstitial",
       "Neurotoxicity Syndromes",
@@ -1719,8 +1669,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of damaging fertility",
-      "May cause an allergic skin reaction",
       "Neurotoxicity Syndromes"
     ],
     "pregnancyNote": null,
@@ -1798,9 +1746,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -1821,9 +1767,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -1845,8 +1789,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Chemical and Drug Induced Liver Injury",
       "Liver Cirrhosis",
       "Kidney Diseases",
@@ -1877,9 +1819,7 @@
     "pubchemCid": 23665582,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -1944,10 +1884,7 @@
     "pubchemCid": 14138,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -1992,7 +1929,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw.",
+    "noael": "1,310 mg/kg bw/day (rat dietary developmental study)",
+    "criticalEffect": "Overall toxicity is low. Not a genotoxicity or carcinogenicity concern — adverse effects on fetal/offspring development were seen only at very high doses, far above normal dietary exposure.",
+    "noaelCitation": "EFSA, 2016 re-evaluation."
   },
   {
     "eNumber": "E211",
@@ -2024,7 +1964,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw.",
+    "noael": "1,310 mg/kg bw/day (rat dietary developmental study)",
+    "criticalEffect": "Overall toxicity is low. Not a genotoxicity or carcinogenicity concern — adverse effects on fetal/offspring development were seen only at very high doses, far above normal dietary exposure.",
+    "noaelCitation": "EFSA, 2016 re-evaluation."
   },
   {
     "eNumber": "E212",
@@ -2032,12 +1975,7 @@
     "pubchemCid": 23661960,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2052,7 +1990,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw."
+    "adiCitation": "JECFA, 2021 (92nd meeting) — group ADI with the benzoate salts, benzaldehyde, benzyl acetate, benzyl alcohol and benzyl benzoate, expressed as benzoic acid equivalents; replaced the 1996 group ADI of 0–5 mg/kg bw.",
+    "noael": "1,310 mg/kg bw/day (rat dietary developmental study, read-across from sodium benzoate)",
+    "criticalEffect": "Overall toxicity is low. Not a genotoxicity or carcinogenicity concern — adverse effects on fetal/offspring development were seen only at very high doses, far above normal dietary exposure.",
+    "noaelCitation": "EFSA, 2016 re-evaluation."
   },
   {
     "eNumber": "E214",
@@ -2061,9 +2002,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
       "Infertility, Female"
     ],
     "pregnancyNote": null,
@@ -2089,10 +2027,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
       "Infertility, Female",
       "Abnormalities, Drug-Induced",
       "Poisoning"
@@ -2120,13 +2054,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "May cause cancer",
-      "Suspected of causing cancer",
-      "Suspected of damaging fertility and the unborn child",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Breast Neoplasms",
       "Kidney Neoplasms",
       "Liver Neoplasms, Experimental",
@@ -2160,8 +2087,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Infertility, Female",
       "Dermatitis, Allergic Contact"
     ],
@@ -2190,8 +2115,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
       "Adenocarcinoma",
       "Carcinoma, Squamous Cell",
       "Lung Neoplasms",
@@ -2214,7 +2137,10 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 54 (1992)",
     "iarcNote": "Evidence inadequate to classify either way.",
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E221",
@@ -2222,12 +2148,7 @@
     "pubchemCid": 24437,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2241,7 +2162,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E222",
@@ -2265,7 +2189,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E223",
@@ -2291,7 +2218,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E224",
@@ -2299,11 +2229,7 @@
     "pubchemCid": 28019,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2317,7 +2243,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E225",
@@ -2325,12 +2254,7 @@
     "pubchemCid": 79148,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2352,12 +2276,7 @@
     "pubchemCid": 24958,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2371,7 +2290,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E228",
@@ -2392,7 +2314,10 @@
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts."
+    "adiCitation": "JECFA, 1998 — group ADI shared with the sodium/potassium/calcium sulfite and metabisulfite salts.",
+    "noael": null,
+    "criticalEffect": "Based on gastric lesions in a subchronic rat feeding study; sulfites also destroy thiamine (vitamin B1) in food. Not considered a developmental, reproductive or carcinogenicity concern. Note: at least one regulatory review (FSANZ) has flagged real uncertainty in how this group ADI was derived from the underlying study data.",
+    "noaelCitation": "JECFA, 1998 (49th meeting); FSANZ review."
   },
   {
     "eNumber": "E230",
@@ -2401,10 +2326,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause cancer",
-      "Suspected of causing cancer",
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Carcinoma",
       "Urinary Bladder Neoplasms"
     ],
@@ -2431,13 +2352,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "May cause cancer",
-      "Suspected of causing cancer",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
       "Urinary Bladder Neoplasms"
     ],
     "pregnancyNote": null,
@@ -2463,13 +2377,7 @@
     "pubchemCid": 23675735,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Suspected of causing cancer",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2612,12 +2520,7 @@
     "pubchemCid": 4101,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing cancer",
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": "Both the hippurate and mandelate salts of methenamine pass into milk in small quantities and appear acceptable to use, even while nursing a newborn. | ◉ Effects in Breastfed Infants | Four newborn infants were allowed to breastfeed in one study after a maternal dose of 1 gram of methenamine hippurate. No adverse…",
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2641,17 +2544,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "May cause cancer",
-      "May cause cancer by inhalation",
-      "Suspected of causing cancer",
-      "Toxic if swallowed",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Adenocarcinoma",
       "Breast Neoplasms",
       "Carcinoma, Squamous Cell",
@@ -2712,10 +2604,7 @@
     "pubchemCid": 3086,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2737,10 +2626,7 @@
     "pubchemCid": 516910,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes skin irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2754,7 +2640,10 @@
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
     "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
-    "adiCitation": "JECFA, 2002 (59th meeting)."
+    "adiCitation": "JECFA, 2002 (59th meeting).",
+    "noael": "6.7 mg/kg bw/day, as nitrite ion (2-year rat study)",
+    "criticalEffect": "Nitrite's key hazard is methemoglobinemia (reduced oxygen-carrying capacity of blood) — heart and lung effects were the basis for the limit. Infants under 3 months are excluded from the general-population ADI due to higher sensitivity.",
+    "noaelCitation": "JECFA, 2002 (59th meeting)."
   },
   {
     "eNumber": "E250",
@@ -2782,7 +2671,10 @@
     "iarcGroup": "2A",
     "iarcCitation": "Vol. 94 (2010)",
     "iarcNote": "Applies specifically to ingested nitrite/nitrate \"under conditions that result in endogenous nitrosation\" (e.g. alongside amines, as can occur with processed meat) — not to the salt on its own in every context.",
-    "adiCitation": "JECFA, 2002 (59th meeting)."
+    "adiCitation": "JECFA, 2002 (59th meeting).",
+    "noael": "6.7 mg/kg bw/day, as nitrite ion (2-year rat study)",
+    "criticalEffect": "Nitrite's key hazard is methemoglobinemia (reduced oxygen-carrying capacity of blood) — heart and lung effects were the basis for the limit. Infants under 3 months are excluded from the general-population ADI due to higher sensitivity.",
+    "noaelCitation": "JECFA, 2002 (59th meeting)."
   },
   {
     "eNumber": "E251",
@@ -2791,10 +2683,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Chromosome Aberrations",
       "Testicular Diseases",
       "Chemical and Drug Induced Liver Injury",
@@ -2822,13 +2710,7 @@
     "pubchemCid": 24434,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2851,8 +2733,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Pyelonephritis"
     ],
     "pregnancyNote": null,
@@ -2878,10 +2758,7 @@
     "pubchemCid": 517044,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2945,10 +2822,7 @@
     "pubchemCid": 6116,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2970,10 +2844,7 @@
     "pubchemCid": 517165,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -2995,9 +2866,7 @@
     "pubchemCid": 54678494,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3124,10 +2993,7 @@
     "pubchemCid": 61503,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3150,8 +3016,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
       "Liver Failure, Acute",
       "Neurotoxicity Syndromes",
       "Peripheral Nervous System Diseases"
@@ -3180,10 +3044,7 @@
     "pubchemCid": 107689,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3205,10 +3066,7 @@
     "pubchemCid": 1032,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3233,10 +3091,7 @@
     "pubchemCid": 2723816,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3259,7 +3114,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye damage",
       "Chemical and Drug Induced Liver Injury"
     ],
     "pregnancyNote": null,
@@ -3285,9 +3139,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May damage fertility and the unborn child",
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Abnormalities, Drug-Induced",
       "Teratogenesis",
       "Chemical and Drug Induced Liver Injury"
@@ -3336,9 +3187,7 @@
     "pubchemCid": 95385,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3360,12 +3209,7 @@
     "pubchemCid": 525,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3387,12 +3231,7 @@
     "pubchemCid": null,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3530,7 +3369,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause an allergic skin reaction",
       "Carcinoma, Hepatocellular",
       "Neoplasms",
       "Precancerous Conditions",
@@ -3569,7 +3407,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause an allergic skin reaction",
       "Carcinoma, Hepatocellular",
       "Neoplasms",
       "Precancerous Conditions",
@@ -3630,10 +3467,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Dermatitis, Allergic Contact",
       "Dermatitis, Atopic",
       "Dermatitis, Contact"
@@ -3664,8 +3497,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
       "Dermatitis, Allergic Contact"
     ],
     "pregnancyNote": null,
@@ -3693,7 +3524,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause an allergic skin reaction",
       "Poisoning",
       "Dermatitis, Allergic Contact",
       "Dermatitis, Atopic"
@@ -3744,10 +3574,7 @@
     "pubchemCid": 54675810,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -3791,14 +3618,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause genetic defects",
-      "Suspected of causing genetic defects",
-      "Suspected of causing cancer",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
       "Kidney Neoplasms",
       "Neoplasm Invasiveness",
       "Chromosome Aberrations",
@@ -3832,10 +3651,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
       "Teratogenesis"
     ],
     "pregnancyNote": null,
@@ -3861,8 +3676,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye irritation",
       "Carcinoma, Renal Cell",
       "Carcinoma, Squamous Cell",
       "Liver Neoplasms, Experimental",
@@ -3902,8 +3715,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
       "Carcinoma, Hepatocellular",
       "Colonic Neoplasms",
       "Gastrointestinal Neoplasms",
@@ -3938,7 +3749,10 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 40 (1987)",
     "iarcNote": "Evidence inadequate to classify either way — not the same as a finding of safety.",
-    "adiCitation": "JECFA, 1996."
+    "adiCitation": "JECFA, 1996.",
+    "noael": "25 mg/kg bw/day (two independent 2-generation reproductive-toxicity studies in rats)",
+    "criticalEffect": "Reproductive-organ and liver-enzyme changes in rat offspring. Not considered a genotoxicity concern; a liver-tumor finding in male rats occurred only at doses roughly 10x above this NOAEL.",
+    "noaelCitation": "JECFA, 1996; EFSA, 2012 re-evaluation."
   },
   {
     "eNumber": "E322a",
@@ -3969,8 +3783,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
       "Carcinoma, Hepatocellular",
       "Carcinoma, Renal Cell",
       "Kidney Neoplasms",
@@ -4021,9 +3833,7 @@
     "pubchemCid": 13144,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4045,10 +3855,7 @@
     "pubchemCid": 311,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": "No data are available on cellulose and citric acid use during breastfeeding. However, the drug is not absorbed from the gastrointestinal tract, so it cannot enter the breastmilk. Cellulose and citric acid is acceptable to use during breastfeeding. | ◉ Effects in Breastfed Infants | Relevant published information was…",
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4071,10 +3878,7 @@
     "pubchemCid": 5975,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4096,10 +3900,7 @@
     "pubchemCid": 9937209,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4122,7 +3923,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye irritation",
       "Precancerous Conditions",
       "Urinary Bladder Neoplasms"
     ],
@@ -4211,11 +4011,7 @@
     "pubchemCid": 439655,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4237,11 +4033,7 @@
     "pubchemCid": 875,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4263,11 +4055,7 @@
     "pubchemCid": 444305,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4373,11 +4161,7 @@
     "pubchemCid": 23666342,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4441,11 +4225,7 @@
     "pubchemCid": 21902459,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4488,10 +4268,7 @@
     "pubchemCid": 1004,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4514,8 +4291,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage",
       "Brain Neoplasms",
       "Breast Neoplasms",
       "Carcinoma, Hepatocellular",
@@ -4591,9 +4366,7 @@
     "pubchemCid": 24203,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4615,11 +4388,7 @@
     "pubchemCid": 24243,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4662,12 +4431,7 @@
     "pubchemCid": 62657,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4689,10 +4453,7 @@
     "pubchemCid": 24450,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4735,9 +4496,7 @@
     "pubchemCid": 24454,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4780,9 +4539,7 @@
     "pubchemCid": 24402,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4825,11 +4582,7 @@
     "pubchemCid": 24439,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4873,10 +4626,7 @@
     "pubchemCid": 8736,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4898,9 +4648,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4921,9 +4669,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4944,10 +4690,7 @@
     "pubchemCid": 196,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -4969,10 +4712,7 @@
     "pubchemCid": 24073,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5015,10 +4755,7 @@
     "pubchemCid": 1110,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5040,10 +4777,7 @@
     "pubchemCid": 9020,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5087,8 +4821,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Kidney Neoplasms",
       "Pancreatic Neoplasms",
       "Chemical and Drug Induced Liver Injury",
@@ -5116,9 +4848,7 @@
     "pubchemCid": 938,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5161,11 +4891,7 @@
     "pubchemCid": 5150303,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5187,11 +4913,7 @@
     "pubchemCid": 6093170,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5213,11 +4935,7 @@
     "pubchemCid": 56840781,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5260,10 +4978,7 @@
     "pubchemCid": 8096,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5330,11 +5045,7 @@
     "pubchemCid": 23693089,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5356,11 +5067,7 @@
     "pubchemCid": 5102882,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5382,11 +5089,7 @@
     "pubchemCid": 133126842,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5472,7 +5175,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
       "Dermatitis, Allergic Contact",
       "Dermatitis, Contact"
     ],
@@ -5710,10 +5412,7 @@
     "pubchemCid": 644102,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5735,10 +5434,7 @@
     "pubchemCid": 24451,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5760,10 +5456,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5784,10 +5477,7 @@
     "pubchemCid": 24403,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5809,9 +5499,7 @@
     "pubchemCid": 23740,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5833,10 +5521,7 @@
     "pubchemCid": 24632,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5858,10 +5543,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5882,11 +5564,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -5907,10 +5585,7 @@
     "pubchemCid": 24455,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6247,9 +5922,7 @@
     "pubchemCid": 15324,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6313,11 +5986,7 @@
     "pubchemCid": 2724691,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6499,10 +6168,7 @@
     "pubchemCid": 10340,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6525,9 +6191,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Precancerous Conditions",
       "Urinary Bladder Neoplasms",
       "Acute Kidney Injury",
@@ -6556,10 +6219,7 @@
     "pubchemCid": 10791,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6581,12 +6241,7 @@
     "pubchemCid": 11430,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6651,9 +6306,7 @@
     "pubchemCid": 14013,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6718,7 +6371,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause an allergic skin reaction",
       "Liver Cirrhosis",
       "Acidosis, Renal Tubular",
       "Gas Poisoning",
@@ -6768,11 +6420,7 @@
     "pubchemCid": 5284359,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6795,8 +6443,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Chemical and Drug Induced Liver Injury"
     ],
     "pregnancyNote": null,
@@ -6821,9 +6467,7 @@
     "pubchemCid": 5360315,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6845,9 +6489,7 @@
     "pubchemCid": 24287,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6869,12 +6511,7 @@
     "pubchemCid": 24479,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6897,7 +6534,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye damage",
       "Renal Insufficiency"
     ],
     "pregnancyNote": null,
@@ -6946,10 +6582,7 @@
     "pubchemCid": 516919,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -6971,9 +6604,7 @@
     "pubchemCid": 24507,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7038,9 +6669,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of damaging the unborn child",
-      "Harmful if swallowed",
-      "May cause an allergic skin reaction",
       "Kidney Diseases",
       "Nephritis, Interstitial",
       "Organophosphate Poisoning"
@@ -7069,13 +6697,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Toxic if swallowed",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
       "Testicular Diseases",
       "Chemical and Drug Induced Liver Injury",
       "Liver Diseases",
@@ -7107,8 +6728,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye damage",
-      "Causes serious eye irritation",
       "Poisoning"
     ],
     "pregnancyNote": null,
@@ -7199,11 +6818,7 @@
     "pubchemCid": 14798,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7226,9 +6841,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Harmful if swallowed",
-      "Causes serious eye damage",
       "Dermatitis, Irritant"
     ],
     "pregnancyNote": null,
@@ -7254,8 +6866,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
       "Chemical and Drug Induced Liver Injury"
     ],
     "pregnancyNote": null,
@@ -7281,10 +6891,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Teratogenesis",
       "Chemical and Drug Induced Liver Injury",
       "End Stage Liver Disease",
@@ -7317,12 +6923,7 @@
     "pubchemCid": 14923,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7366,11 +6967,7 @@
     "pubchemCid": 14778,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7393,7 +6990,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye irritation",
       "Chemical and Drug Induced Liver Injury",
       "Kidney Diseases"
     ],
@@ -7420,9 +7016,7 @@
     "pubchemCid": 26129,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7444,11 +7038,7 @@
     "pubchemCid": 9605257,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7512,12 +7102,7 @@
     "pubchemCid": 3032541,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7539,12 +7124,7 @@
     "pubchemCid": 23266,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7571,7 +7151,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye irritation",
       "Lung Neoplasms",
       "Infertility",
       "Chemical and Drug Induced Liver Injury",
@@ -7706,10 +7285,7 @@
     "pubchemCid": 264,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7731,11 +7307,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7756,11 +7328,7 @@
     "pubchemCid": 3893,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7782,9 +7350,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7805,10 +7371,7 @@
     "pubchemCid": 379,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7831,8 +7394,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation",
       "Chemical and Drug Induced Liver Injury",
       "Fatty Liver",
       "Hepatomegaly",
@@ -7861,10 +7422,7 @@
     "pubchemCid": 5281,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes skin irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7886,11 +7444,7 @@
     "pubchemCid": 2969,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7912,9 +7466,7 @@
     "pubchemCid": 11005,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -7936,10 +7488,7 @@
     "pubchemCid": 11177,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8129,10 +7678,7 @@
     "pubchemCid": 12530,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8175,11 +7721,7 @@
     "pubchemCid": 22197,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8201,12 +7743,7 @@
     "pubchemCid": 3610,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May damage fertility",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8250,8 +7787,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing cancer",
-      "Fatal if swallowed",
       "Breast Neoplasms",
       "Mammary Neoplasms, Experimental",
       "Prostatic Neoplasms",
@@ -8286,7 +7821,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Causes serious eye irritation",
       "Testicular Diseases",
       "Chemical and Drug Induced Liver Injury",
       "Fatty Liver",
@@ -8317,9 +7851,7 @@
     "pubchemCid": 23695977,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8362,10 +7894,7 @@
     "pubchemCid": 135398631,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8471,12 +8000,7 @@
     "pubchemCid": 8369,
     "concern": "high",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8498,12 +8022,7 @@
     "pubchemCid": null,
     "concern": "high",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8524,9 +8043,7 @@
     "pubchemCid": 21059,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8674,11 +8191,7 @@
     "pubchemCid": 11192,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8817,10 +8330,7 @@
     "pubchemCid": 23665710,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8863,9 +8373,7 @@
     "pubchemCid": 5862,
     "concern": "moderate",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": "Linked in toxicology literature to: Diabetes Mellitus, Type 2.",
     "hypertensionNote": null,
@@ -8888,11 +8396,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8913,9 +8417,7 @@
     "pubchemCid": 60960,
     "concern": "moderate",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Harmful if swallowed"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8937,10 +8439,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8961,11 +8460,7 @@
     "pubchemCid": null,
     "concern": "moderate",
     "halalStatus": "mashbooh",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -8987,7 +8482,6 @@
     "concern": "moderate",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Harmful if swallowed",
       "Chemical and Drug Induced Liver Injury"
     ],
     "pregnancyNote": null,
@@ -9012,13 +8506,7 @@
     "pubchemCid": 24412,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9040,13 +8528,7 @@
     "pubchemCid": 62648,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9069,12 +8551,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "May cause cancer",
-      "Suspected of causing cancer",
-      "Toxic if swallowed",
-      "Harmful if swallowed",
-      "Causes serious eye irritation",
       "Carcinoma",
       "Carcinoma, Renal Cell",
       "Kidney Neoplasms",
@@ -9107,9 +8583,7 @@
     "pubchemCid": 312,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May cause an allergic skin reaction"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9132,9 +8606,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "Toxic if swallowed",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled",
       "Gas Poisoning"
     ],
     "pregnancyNote": null,
@@ -9229,8 +8700,6 @@
     "concern": "high",
     "halalStatus": "halal",
     "toxicityEndpoints": [
-      "May cause an allergic skin reaction",
-      "Causes serious eye irritation",
       "Mouth Neoplasms",
       "Neoplasms",
       "Skin Neoplasms",
@@ -9261,12 +8730,7 @@
     "pubchemCid": 14779,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9351,12 +8815,7 @@
     "pubchemCid": 947,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing genetic defects",
-      "Harmful if swallowed",
-      "Causes serious eye damage",
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": "No information is available on the clinical use of liquid nitrogen on the skin during breastfeeding. Because it is a nontoxic gas that is unlikely to appear in breastmilk or be absorbed by the infant, it is considered safe to use during breastfeeding. No special precautions are required. | ◉ Effects in Breastfed…",
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9405,10 +8864,7 @@
     "pubchemCid": 7843,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May cause genetic defects",
-      "May cause cancer"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9430,10 +8886,7 @@
     "pubchemCid": 6360,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May cause genetic defects",
-      "May cause cancer"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9623,7 +9076,10 @@
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 134 (2024)",
     "iarcNote": "Limited evidence for liver cancer in humans; IARC's most recent evaluation (2023/24).",
-    "adiCitation": "JECFA, most recently reaffirmed 2023 — unchanged even after IARC's parallel 2023 hazard classification (see IARC card above)."
+    "adiCitation": "JECFA, most recently reaffirmed 2023 — unchanged even after IARC's parallel 2023 hazard classification (see IARC card above).",
+    "noael": "4,000 mg/kg bw/day (chronic animal toxicity studies)",
+    "criticalEffect": "The ADI is this NOAEL divided by the standard 100-fold safety factor. Not a genotoxicity or cancer concern in EFSA's assessment — IARC's parallel hazard classification is a separate judgment (see IARC card above).",
+    "noaelCitation": "EFSA, 2013 re-evaluation."
   },
   {
     "eNumber": "E952",
@@ -9631,10 +9087,7 @@
     "pubchemCid": 22186,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9656,10 +9109,7 @@
     "pubchemCid": 7533,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": "Very little cyclamate enters breastmilk after maternal ingestion. However, some authors suggest that women may wish to limit the consumption of nonnutritive sweeteners while breastfeeding because their effect on the nursing infants are unknown. | ◉ Effects in Breastfed Infants | Relevant published information was not…",
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9703,10 +9153,7 @@
     "pubchemCid": 23665706,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9728,10 +9175,7 @@
     "pubchemCid": 8752,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9799,7 +9243,10 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans.",
-    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts. (Corrected — this entry previously showed 9.0 mg/kg bw/day, which doesn't match the published group ADI.)"
+    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts. (Corrected — this entry previously showed 9.0 mg/kg bw/day, which doesn't match the published group ADI.)",
+    "noael": null,
+    "criticalEffect": "Historically based on bladder tumors seen in male rats after lifetime high-dose exposure — but this is now understood to be a rat-specific mechanism (microscopic urinary crystals forming only in high-sodium, high-pH rat urine), not relevant to humans. This is the same reasoning behind IARC's downgrade from Group 2B to Group 3 (see IARC card above).",
+    "noaelCitation": "IARC (1999 re-evaluation); OEHHA/EPA review, 1994."
   },
   {
     "eNumber": "E954",
@@ -9820,7 +9267,10 @@
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "Downgraded from an earlier Group 2B after mechanistic studies showed the rat bladder-tumor pathway doesn't apply to humans.",
-    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts."
+    "adiCitation": "JECFA, 1993 (41st meeting) — group ADI for saccharin and its calcium, potassium and sodium salts.",
+    "noael": null,
+    "criticalEffect": "Historically based on bladder tumors seen in male rats after lifetime high-dose exposure — but this is now understood to be a rat-specific mechanism (microscopic urinary crystals forming only in high-sodium, high-pH rat urine), not relevant to humans. This is the same reasoning behind IARC's downgrade from Group 2B to Group 3 (see IARC card above).",
+    "noaelCitation": "IARC (1999 re-evaluation); OEHHA/EPA review, 1994."
   },
   {
     "eNumber": "E955",
@@ -9871,9 +9321,7 @@
     "pubchemCid": 1151816,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "May cause allergy or asthma symptoms or breathing difficulties if inhaled"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -9939,12 +9387,7 @@
     "pubchemCid": 6918840,
     "concern": "high",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Suspected of causing cancer",
-      "Harmful if swallowed",
-      "Causes skin irritation",
-      "Causes serious eye damage"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
@@ -10071,10 +9514,7 @@
     "pubchemCid": 222285,
     "concern": "moderate",
     "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Causes skin irritation",
-      "Causes serious eye irritation"
-    ],
+    "toxicityEndpoints": [],
     "pregnancyNote": null,
     "diabetesNote": null,
     "hypertensionNote": null,
