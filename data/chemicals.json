@@ -1,5 +1,146 @@
 [
   {
+    "eNumber": "E150d",
+    "name": "Caramel Colour, Class IV (Sulphite Ammonia Caramel)",
+    "pubchemCid": null,
+    "concern": "moderate",
+    "halalStatus": "halal",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [],
+    "sources": [
+      "JECFA",
+      "EFSA"
+    ],
+    "adi": "0–200 mg/kg bw/day (0–150 mg/kg bw/day on a solids basis)",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1985 (29th meeting); EFSA's 2010 re-evaluation of caramel colours (E150a-d) (EFSA Journal 2011;9(3):2004) set a group ADI of 300 mg/kg bw/day. Used for its dark colour in colas and other dark soft drinks; manufacturing by-product 4-methylimidazole is capped by purity specifications."
+  },
+  {
+    "eNumber": "E322",
+    "name": "Lecithin",
+    "pubchemCid": null,
+    "concern": "ok",
+    "halalStatus": "halal",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [
+      "Hypersensitivity"
+    ],
+    "sources": [
+      "JECFA",
+      "EFSA"
+    ],
+    "adi": "Not limited — no numerical ADI established",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1973 (17th meeting), ADI 'not limited'; reaffirmed by EFSA's 2017 re-evaluation (EFSA Journal 2017). Usually extracted from soybean oil (occasionally sunflower, rapeseed or egg yolk), so soy- or egg-allergic individuals should check the source."
+  },
+  {
+    "eNumber": "E102",
+    "name": "Tartrazine",
+    "pubchemCid": 164825,
+    "concern": "moderate",
+    "halalStatus": "halal",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [
+      "Hypersensitivity",
+      "Asthma",
+      "Urticaria"
+    ],
+    "sources": [
+      "PubChem",
+      "JECFA",
+      "EFSA"
+    ],
+    "adi": "0–7.5 mg/kg bw/day",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1964 (8th meeting); ADI reaffirmed by EFSA's 2009 re-evaluation (EFSA Journal 2009;7(11):1331). EU law additionally requires a warning that tartrazine 'may have an adverse effect on activity and attention in children'."
+  },
+  {
+    "eNumber": "E415",
+    "name": "Xanthan Gum",
+    "pubchemCid": null,
+    "concern": "ok",
+    "halalStatus": "halal",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [],
+    "sources": [
+      "JECFA",
+      "EFSA"
+    ],
+    "adi": "Not specified — no numerical limit considered necessary at reported use levels",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1986 (30th meeting); reaffirmed by EFSA's 2017 re-evaluation (EFSA Journal 2017;15(7):4909). Produced by fermentation of a carbohydrate with Xanthomonas campestris; considered of no safety concern at proposed use levels, including in infant formula."
+  },
+  {
+    "eNumber": "E428",
+    "name": "Gelatin",
+    "pubchemCid": null,
+    "concern": "moderate",
+    "halalStatus": "mashbooh",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [
+      "Hypersensitivity"
+    ],
+    "sources": [
+      "JECFA",
+      "EFSA",
+      "Open Food Facts taxonomy"
+    ],
+    "adi": "Not limited — no numerical ADI established",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1970 (14th meeting) — 'ADI not limited'. Toxicologically inert, but halal status depends entirely on the animal source (halal-slaughtered bovine or fish gelatin is halal; pork-derived gelatin, common in many manufactured sweets, is not) and the source is rarely disclosed on packaging unless explicitly stated, e.g. 'Beef Gelatin (Halal)'."
+  },
+  {
+    "eNumber": "E1400",
+    "name": "Dextrins (Roasted Starch)",
+    "pubchemCid": null,
+    "concern": "ok",
+    "halalStatus": "halal",
+    "toxicityEndpoints": [],
+    "pregnancyNote": null,
+    "diabetesNote": null,
+    "hypertensionNote": null,
+    "allergens": [],
+    "sources": [
+      "JECFA"
+    ],
+    "adi": "Not specified — no numerical limit established",
+    "adiPopulation": "general population",
+    "iarcGroup": null,
+    "iarcCitation": null,
+    "iarcNote": null,
+    "adiCitation": "JECFA, 1982 (26th meeting), reaffirmed 2016 (82nd meeting) — modified starch produced by acid/heat treatment of food starch; no safety concern identified at normal use levels."
+  },
+  {
     "eNumber": "E100",
     "name": "Curcumin",
     "pubchemCid": 969516,
@@ -234,12 +375,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–3 mg/kg bw/day (JECFA, 2016); EFSA’s own re-evaluation set a stricter 0.5 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1984 (28th meeting), ADI revised to 0-3 mg/kg bw at the 82nd meeting (2016) based on D&C Yellow No. 10 toxicology data. EFSA's 2009 re-evaluation (EFSA Journal 2009;7(11):1329) recommended a much lower 0.5 mg/kg bw/day after finding refined exposure estimates exceeded the old ADI.",
     "pathwayCount": 104,
     "topPathways": [
       {
@@ -770,12 +911,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.1 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1990 (37th meeting), reaffirmed 2018 (86th meeting). One of the lowest ADIs among approved food colours, set after studies showed erythrosine elevates serum TSH and produces benign thyroid tumours in rats at very high doses (>2500 mg/kg bw/day).",
     "pathwayCount": 93,
     "topPathways": [
       {
@@ -877,12 +1018,12 @@
       "CTD",
       "EFSA OpenFoodTox"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–7 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1981 (25th meeting), reaffirmed 2016 (82nd meeting). EFSA's 2009 re-evaluation flagged that under maximum-permitted-level scenarios, 1-10 year old children's intake could exceed the ADI; a 2015 refined EFSA exposure assessment using real-world use data found exposure stayed below it.",
     "pathwayCount": 14,
     "topPathways": [
       {
@@ -1056,12 +1197,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–6 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1969 (13th meeting) originally set 0-12.5 mg/kg bw/day; revised down to 0-6 mg/kg bw/day at the 84th meeting (2017) and by EFSA's 2010 re-evaluation, based on a NOAEL of 631 mg/kg bw/day in a chronic rat study.",
     "pathwayCount": 8,
     "topPathways": [
       {
@@ -2955,12 +3096,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–10 mg/kg bw/day (group ADI, shared with methylparaben)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1973 (17th meeting). Group ADI covers the sum of methyl and ethyl parabens and their sodium salts; propylparaben (E216) was explicitly excluded from this group ADI in 2006 after reproductive effects were found in male rats.",
     "pathwayCount": 69,
     "topPathways": [
       {
@@ -3005,12 +3146,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI established — excluded from the parabens’ group ADI",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "EFSA, 2004 (AFC Panel opinion) and JECFA, 2006 (67th meeting): unlike methyl- and ethylparaben, propylparaben could not be assigned a numerical ADI after studies found effects on reproductive parameters in male rats; EU subsequently banned E216 from food in 2006 (Directive 2006/52/EC) and California banned it in 2023.",
     "pathwayCount": 272,
     "topPathways": [
       {
@@ -3112,12 +3253,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–10 mg/kg bw/day (group ADI, shared with ethylparaben)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 1973 (17th meeting). Group ADI covers the sum of methyl and ethyl parabens and their sodium salts; propylparaben (E216) was explicitly excluded from this group ADI in 2006 after reproductive effects were found in male rats.",
     "pathwayCount": 153,
     "topPathways": [
       {
@@ -3490,12 +3631,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.4 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": "3",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "Evidence inadequate to classify either way.",
-    "adiCitation": null,
+    "adiCitation": "JECFA/JMPR, 1964 (8th meeting) originally 0-0.2 mg/kg bw, revised to 0-0.4 mg/kg bw by JMPR in 1999. Used only for post-harvest waxing/treatment of citrus fruit, pears and apples — not added to processed foods.",
     "pathwayCount": 26,
     "topPathways": [
       {
@@ -3535,12 +3676,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No separate ADI — rapidly converts to 2-phenylphenol (E231), whose 0–0.4 mg/kg bw/day ADI applies",
+    "adiPopulation": "general population",
     "iarcGroup": "2B",
     "iarcCitation": "Vol. 73 (1999)",
     "iarcNote": "The sodium salt is classified separately from the free acid (E231, Group 3) and carries a different evaluation.",
-    "adiCitation": null
+    "adiCitation": "JECFA/JMPR, 1964 (8th meeting), ADI for the sodium salt withdrawn in 1999 because it dissociates rapidly to 2-phenylphenol in the body."
   },
   {
     "eNumber": "E233",
@@ -10881,84 +11022,6 @@
     ]
   },
   {
-    "eNumber": "E605",
-    "name": "Aminoparathion",
-    "pubchemCid": 220,
-    "concern": "ok",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": "2B",
-    "iarcCitation": "Vol. 112 (2017)",
-    "iarcNote": "Evaluated together with parathion; an agricultural pesticide, not an intentionally added food additive.",
-    "adiCitation": null
-  },
-  {
-    "eNumber": "E605",
-    "name": "Parathion",
-    "pubchemCid": 991,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Breast Neoplasms",
-      "Mammary Neoplasms, Experimental",
-      "Prostatic Neoplasms",
-      "Infertility, Male",
-      "Abnormalities, Drug-Induced",
-      "Organophosphate Poisoning",
-      "Dermatitis, Atopic"
-    ],
-    "pregnancyNote": "Literature-reported pregnancy complications: Premature Birth.",
-    "diabetesNote": "Linked in toxicology literature to: Diabetes Mellitus.",
-    "hypertensionNote": null,
-    "allergens": [
-      "Asthma",
-      "Dermatitis, Atopic"
-    ],
-    "sources": [
-      "PubChem",
-      "CTD",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": "2B",
-    "iarcCitation": "Vol. 112 (2017)",
-    "iarcNote": "An agricultural pesticide, not an intentionally added food additive — may appear here as a residue entry.",
-    "adiCitation": null,
-    "pathwayCount": 34,
-    "topPathways": [
-      {
-        "name": "Xenobiotics",
-        "pValue": "3.98e-12"
-      },
-      {
-        "name": "CYP2E1 reactions",
-        "pValue": "1.09e-06"
-      },
-      {
-        "name": "Metallothioneins bind metals",
-        "pValue": "1.09e-06"
-      },
-      {
-        "name": "Cytochrome P450 - arranged by substrate type",
-        "pValue": "1.09e-06"
-      },
-      {
-        "name": "Biosynthesis of maresin-like SPMs",
-        "pValue": "2.87e-06"
-      }
-    ]
-  },
-  {
     "eNumber": "E621",
     "name": "Monosodium Glutamate",
     "pubchemCid": 23672308,
@@ -12062,8 +12125,8 @@
     "adi": null,
     "adiPopulation": null,
     "iarcGroup": "2B",
-    "iarcCitation": "Vol. 73 (1999)",
-    "iarcNote": "Sufficient evidence in animal studies; no adequate human data.",
+    "iarcCitation": "IARC, 1999 (Vol. 73) — possibly carcinogenic to humans, based on kidney and thyroid tumours in animal studies.",
+    "iarcNote": "JECFA (39th meeting, 1992) concluded its use as a flour-treatment agent is 'not appropriate' and withdrew its prior acceptable treatment level — effectively no safe level was established for this use. Banned in the EU, UK, Canada, Brazil, India, Japan, China and (since 2023) California; still permitted in most U.S. states, where it strengthens dough in some breads and flour.",
     "adiCitation": null,
     "pathwayCount": 197,
     "topPathways": [

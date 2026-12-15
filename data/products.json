@@ -1,0 +1,251 @@
+[
+  {
+    "barcode": "0000000000001",
+    "name": "Demo Cola",
+    "brand": "Sample Beverage Co.",
+    "eNumbers": ["E211", "E150d", "E951"]
+  },
+  {
+    "barcode": "0000000000002",
+    "name": "Demo Instant Noodles",
+    "brand": "Sample Snack Foods",
+    "eNumbers": ["E621", "E322"]
+  },
+  {
+    "barcode": "0000000000003",
+    "name": "Demo Fruit Candy",
+    "brand": "Sample Confectionery",
+    "eNumbers": ["E120", "E100"]
+  },
+  {
+    "barcode": "0000000000004",
+    "name": "Demo Marshmallows",
+    "brand": "Sample Confectionery",
+    "eNumbers": ["E428"]
+  },
+  {
+    "barcode": "0000000000005",
+    "name": "Demo Chewing Gum",
+    "brand": "Sample Confectionery",
+    "eNumbers": ["E171", "E322"]
+  },
+  {
+    "barcode": "0788821001436",
+    "name": "Seasoning Mix",
+    "brand": "Shan",
+    "eNumbers": ["E260", "E330", "E621"],
+    "novaGroup": 4,
+    "nutriScoreGrade": "e"
+  },
+  {
+    "barcode": "0788821013149",
+    "name": "Seasoning Mix - Chicken Tikka BX",
+    "brand": "Shan",
+    "eNumbers": ["E330"],
+    "novaGroup": 4
+  },
+  {
+    "barcode": "0788821013835",
+    "name": "Shoop Noodles",
+    "brand": "Shan",
+    "eNumbers": ["E320", "E321", "E330", "E334"],
+    "novaGroup": 4,
+    "nutriScoreGrade": "e",
+    "ingredientsText": "wheat flour, refined palm oil, salt, sodium and potassium phosphates and carbonates, permitted food colour (Beta-Carotene) and antioxidants (BHT and BHA), corn starch, salt, sugar, onion powder, red chilli"
+  },
+  {
+    "barcode": "0620514006130",
+    "name": "Tomato Ketchup",
+    "brand": "National",
+    "eNumbers": ["E211", "E415", "E466"],
+    "novaGroup": 4,
+    "nutriScoreGrade": "d",
+    "ingredientsText": "Tomato Paste (>8% Tomato Solid), Sugar, Vinegar, Salt, Mixed Spices, Stabilizer (Xanthan Gum & Carboxymethyl Cellulose), Preservatives (Sodium Benzoate), sulphites."
+  },
+  {
+    "barcode": "0620514009476",
+    "name": "Tomato Ketchup (235g)",
+    "brand": "National",
+    "eNumbers": ["E211", "E415", "E466"],
+    "novaGroup": 4,
+    "nutriScoreGrade": "d",
+    "ingredientsText": "Tomato Paste (>8% tomato solids), Sugar, Vinegar, Salt, Mixed Spices, Stabilizer (Xanthan Gum & Carboxymethyl Cellulose), Preservative (Sodium Benzoate). May contain sulphites."
+  },
+  {
+    "barcode": "0620514001036",
+    "name": "Chat Masala",
+    "brand": "National",
+    "eNumbers": ["E330"],
+    "novaGroup": 3
+  },
+  {
+    "barcode": "0620514000701",
+    "name": "Mixed Pickle in Oil",
+    "brand": "National",
+    "eNumbers": ["E211"],
+    "novaGroup": 3,
+    "nutriScoreGrade": "b"
+  },
+  {
+    "barcode": "8961102504624",
+    "name": "ABC Jelly",
+    "brand": "Candyland",
+    "eNumbers": ["E102", "E110", "E122", "E133", "E240", "E330", "E428"],
+    "novaGroup": 4,
+    "ingredientsText": "Glucose Syrup, Sugar, Beef Gelatin (Halal), Corn Starch, Citric Acid (E-330), Hydrogenated Vegetable Oil, Artificial Food Flavors (Mango, Pineapple, Strawberry & Orange) and Artificial Food Colors"
+  },
+  {
+    "barcode": "7961104501066",
+    "name": "Neon Crawlers Jelly",
+    "brand": "Candyland",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002755974",
+    "name": "Gluco",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002527151",
+    "name": "Sooper",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002758838",
+    "name": "Sooper Soft Bakes",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002758999",
+    "name": "SOOPER (Chocolate Biscuits)",
+    "brand": "Peek Freans",
+    "eNumbers": ["E102", "E1400", "E503(ii)"],
+    "novaGroup": 4,
+    "nutriScoreGrade": "e",
+    "ingredientsText": "Wheat Flour, Hydrogenated Vegetable Oil (Palm), Sugar, Fresh Eggs, Cocoa Powder, Liquid Glucose Dextrose, Dextrin, Salt, Whey Powder (Milk), Skimmed Milk Powder, Raising Agents (Ammonium Bicarbonate)"
+  },
+  {
+    "barcode": "8964003593094",
+    "name": "Cake Up",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "7964382758832",
+    "name": "Sooper Soft Bakers",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002526178",
+    "name": "Rio Strawberry Vanilla",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002526963",
+    "name": "Whole Wheat Sugar Free",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002759545",
+    "name": "Chocolicious - Vanilla Chocolate Chip Cookies",
+    "brand": "Peek Freans",
+    "eNumbers": [],
+    "nutriScoreGrade": "e"
+  },
+  {
+    "barcode": "8964003590574",
+    "name": "Cake Up Double Chocolate",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964002526994",
+    "name": "Whole Wheat Slices",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964003590611",
+    "name": "Cake Up Triple Chocolate",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964003590970",
+    "name": "Gluco Teddy",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8964004770821",
+    "name": "Whole Wheat Slices Sugar Free",
+    "brand": "Peek Freans",
+    "eNumbers": []
+  },
+  {
+    "barcode": "0671866117449",
+    "name": "Snackers Pizza Flavour",
+    "brand": "Kolson",
+    "eNumbers": []
+  },
+  {
+    "barcode": "0671866116800",
+    "name": "Potato Sticks",
+    "brand": "Kolson",
+    "eNumbers": []
+  },
+  {
+    "barcode": "0671866277334",
+    "name": "Large Elbow Pasta",
+    "brand": "Kolson",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961100283330",
+    "name": "Cake",
+    "brand": "Hilal",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961100283804",
+    "name": "Fresh Up Flour",
+    "brand": "Hilal",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961003622625",
+    "name": "Tuc Biscuit",
+    "brand": "LU",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961003021763",
+    "name": "Nankhatai",
+    "brand": "LU",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961003504013",
+    "name": "Milcolu Double Milk Sandwich",
+    "brand": "LU",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961003090349",
+    "name": "Candi Original",
+    "brand": "LU",
+    "eNumbers": []
+  },
+  {
+    "barcode": "8961103601339",
+    "name": "Tapal Danedar 3 in 1 Instant",
+    "brand": "Tapal",
+    "eNumbers": []
+  }
+]
