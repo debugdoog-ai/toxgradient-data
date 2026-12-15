@@ -553,54 +553,6 @@
   },
   {
     "eNumber": "E111",
-    "name": "1-Naphthol",
-    "pubchemCid": 7005,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Infertility, Male"
-    ],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem",
-      "CTD",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 37,
-    "topPathways": [
-      {
-        "name": "Xenobiotics",
-        "pValue": "4.44e-28"
-      },
-      {
-        "name": "Biological oxidations",
-        "pValue": "1.11e-27"
-      },
-      {
-        "name": "Cytochrome P450 - arranged by substrate type",
-        "pValue": "7.51e-24"
-      },
-      {
-        "name": "Phase I - Functionalization of compounds",
-        "pValue": "7.75e-21"
-      },
-      {
-        "name": "Aspirin ADME",
-        "pValue": "2.20e-19"
-      }
-    ]
-  },
-  {
-    "eNumber": "E111",
     "name": "Benzenesulfonic acid, 4-[2-(4-hydroxy-1-naphthalenyl)diazenyl]-, sodium salt (1:1)",
     "pubchemCid": 135513128,
     "concern": "ok",
@@ -613,12 +565,12 @@
     "sources": [
       "PubChem"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "Orange GGN (E111) has been forbidden for use in foods in the EU since 1 January 1978 and was never included in the Codex Alimentarius food additives list; it is not evaluated by JECFA and carries no ADI."
   },
   {
     "eNumber": "E120",
@@ -1338,12 +1290,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–25 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 84th meeting (2017), FAO JECFA Monographs 20. Approved in the US (FD&C Green No. 3); not authorized for food use in the EU/Japan.",
     "pathwayCount": 2,
     "topPathways": [
       {
@@ -1538,12 +1490,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Limited by Good Manufacturing Practice (GMP) — no numerical ADI",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 14th meeting (1970) — use as an extraction/carrier solvent is 'limited by GMP'. The 46th meeting (1996) separately concluded ethanol poses no safety concern at current intake levels when used in ethyl-ester flavouring agents.",
     "pathwayCount": 286,
     "topPathways": [
       {
@@ -1705,8 +1657,8 @@
     ]
   },
   {
-    "eNumber": "E152",
-    "name": "Carbon",
+    "eNumber": "E153",
+    "name": "Vegetable Carbon (Carbon Black)",
     "pubchemCid": 5462310,
     "concern": "high",
     "halalStatus": "halal",
@@ -2141,50 +2093,6 @@
     ]
   },
   {
-    "eNumber": "E163c",
-    "name": "Malvidin",
-    "pubchemCid": null,
-    "concern": "ok",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 241,
-    "topPathways": [
-      {
-        "name": "Apoptotic factor-mediated response",
-        "pValue": "6.21e-07"
-      },
-      {
-        "name": "Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways",
-        "pValue": "6.21e-07"
-      },
-      {
-        "name": "Leishmania infection",
-        "pValue": "6.21e-07"
-      },
-      {
-        "name": "Intrinsic Pathway for Apoptosis",
-        "pValue": "6.21e-07"
-      },
-      {
-        "name": "Programmed Cell Death",
-        "pValue": "6.21e-07"
-      }
-    ]
-  },
-  {
     "eNumber": "E164",
     "name": "Crocetin digentiobiosyl ester",
     "pubchemCid": 44630212,
@@ -2547,12 +2455,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated (as surface colorant)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 21st meeting (1977) — limited use as a surface/silvering decoration on confectionery was not considered a hazard. Aluminium from this and other aluminium-containing additives also falls under a group tolerable intake (JECFA PTWI 2 mg/kg bw/week, 2011; EFSA TWI 1 mg/kg bw/week, 2008) covering total aluminium exposure from all food-additive sources combined.",
     "pathwayCount": 48,
     "topPathways": [
       {
@@ -2600,12 +2508,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI established — safety not confirmed",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "EFSA re-evaluations (2016, follow-up 2025) concluded the safety of silver (E174) as a food colourant cannot be confirmed due to data gaps on particle size/characterisation and genotoxicity of silver nanoparticles.",
     "pathwayCount": 205,
     "topPathways": [
       {
@@ -2746,27 +2654,6 @@
     "allergens": [],
     "sources": [
       "PubChem"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null
-  },
-  {
-    "eNumber": "E180",
-    "name": "Litholrubine BK",
-    "pubchemCid": null,
-    "concern": "moderate",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "GHS Classification"
     ],
     "adi": null,
     "adiPopulation": null,
@@ -3178,62 +3065,6 @@
   },
   {
     "eNumber": "E218",
-    "name": "Isoprene",
-    "pubchemCid": 6557,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Breast Neoplasms",
-      "Kidney Neoplasms",
-      "Liver Neoplasms, Experimental",
-      "Lung Neoplasms",
-      "Mammary Neoplasms, Animal",
-      "Mammary Neoplasms, Experimental",
-      "Neoplasm Invasiveness",
-      "Stomach Neoplasms",
-      "Testicular Neoplasms"
-    ],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem",
-      "CTD",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 222,
-    "topPathways": [
-      {
-        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
-        "pValue": "7.35e-08"
-      },
-      {
-        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
-        "pValue": "7.35e-08"
-      },
-      {
-        "name": "MITF-M-regulated melanocyte development",
-        "pValue": "7.35e-08"
-      },
-      {
-        "name": "Estrogen-dependent nuclear events downstream of ESR-membrane signaling",
-        "pValue": "2.05e-07"
-      },
-      {
-        "name": "PTK6 Regulates Cell Cycle",
-        "pValue": "5.87e-07"
-      }
-    ]
-  },
-  {
-    "eNumber": "E218",
     "name": "Methylparaben",
     "pubchemCid": 7456,
     "concern": "high",
@@ -3494,28 +3325,6 @@
   },
   {
     "eNumber": "E225",
-    "name": "1,4-Butanedithiol",
-    "pubchemCid": 79148,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null
-  },
-  {
-    "eNumber": "E225",
     "name": "Potassium Sulfite",
     "pubchemCid": 24958,
     "concern": "high",
@@ -3582,12 +3391,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.05 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 8th meeting (1964); conditional acceptance 0.05–0.25 mg/kg bw/day. Used as a fungistatic preservative in citrus-fruit wrapping paper, not added directly to food.",
     "pathwayCount": 32,
     "topPathways": [
       {
@@ -3709,12 +3518,12 @@
       "CTD",
       "EFSA OpenFoodTox"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.1 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 40th meeting (1992), confirmed 58th meeting (2002); acute RfD of 0.1 mg/kg bw also established, based on a NOEL of 10 mg/kg bw/day in dogs.",
     "pathwayCount": 49,
     "topPathways": [
       {
@@ -3889,12 +3698,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–0.15 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 17th meeting (1973). EU restricts use to Provolone cheese (EFSA re-evaluation 2015), with a maximum residual level of 25 mg/kg expressed as formaldehyde."
   },
   {
     "eNumber": "E240",
@@ -4505,12 +4314,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 17th meeting (1973) — ADI not limited (neither D(−)- nor DL-lactic acid should be used in infant foods), reaffirmed 2001.",
     "pathwayCount": 236,
     "topPathways": [
       {
@@ -4719,12 +4528,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated (JECFA); EFSA group ADI 0.16 mg boron/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 6th meeting (1961) — no ADI allocated. EFSA (2013) re-evaluation set a group ADI of 0.16 mg boron/kg bw/day shared with sodium tetraborate/borax (E285), based on developmental toxicity; EU restricts use to caviar only (max 4 g boric acid/kg).",
     "pathwayCount": 109,
     "topPathways": [
       {
@@ -4807,56 +4616,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 38,
-    "topPathways": [
-      {
-        "name": "Caspase-mediated cleavage of cytoskeletal proteins",
-        "pValue": "1.34e-03"
-      },
-      {
-        "name": "Apoptotic cleavage of cellular proteins",
-        "pValue": "6.71e-03"
-      },
-      {
-        "name": "Apoptotic execution phase",
-        "pValue": "8.55e-03"
-      },
-      {
-        "name": "Regulation of MITF-M dependent genes involved in metabolism",
-        "pValue": "2.24e-02"
-      },
-      {
-        "name": "Stimulation of the cell death response by PAK-2p34",
-        "pValue": "2.24e-02"
-      }
-    ]
-  },
-  {
-    "eNumber": "E296",
-    "name": "Malic acid",
-    "pubchemCid": null,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 13th meeting (1969) — group ADI 'not specified' for malic acid and its sodium, potassium and calcium salts; not applicable to D(−)-malic acid in very young infants.",
     "pathwayCount": 38,
     "topPathways": [
       {
@@ -4950,12 +4715,12 @@
       "CTD",
       "LactMed"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA — long-standing group ADI 'not specified' for ascorbic acid and its sodium/calcium/potassium salts (Vitamin C), reflecting its very low toxicity and essential-nutrient status.",
     "pathwayCount": 299,
     "topPathways": [
       {
@@ -5097,12 +4862,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0.15–2 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 30th meeting (1986) — group ADI for dl-alpha-tocopherol and d-alpha-tocopherol concentrate, singly or in combination. EFSA (2015) did not set an ADI but derived a Tolerable Upper Intake Level of 300 mg/day (adults) for vitamin E.",
     "pathwayCount": 423,
     "topPathways": [
       {
@@ -5159,12 +4924,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0.15–2 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 30th meeting (1986) — group ADI for dl-alpha-tocopherol and d-alpha-tocopherol concentrate, singly or in combination."
   },
   {
     "eNumber": "E309",
@@ -5421,62 +5186,6 @@
     "iarcCitation": null,
     "iarcNote": null,
     "adiCitation": null
-  },
-  {
-    "eNumber": "E319",
-    "name": "Hydroquinone",
-    "pubchemCid": 785,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Kidney Neoplasms",
-      "Neoplasm Invasiveness",
-      "Chromosome Aberrations",
-      "Kidney Diseases",
-      "Poisoning",
-      "Dermatitis, Allergic Contact"
-    ],
-    "pregnancyNote": "Topical hydroquinone has not been studied during breastfeeding. Although hydroquinone is not contraindicated during breastfeeding, some experts feel that long-term use of hydroquinone should not be used in nursing mothers. If hydroquinone is used, ensure that the infant's skin does not come into direct contact with…",
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [
-      "Dermatitis, Allergic Contact"
-    ],
-    "sources": [
-      "PubChem",
-      "CTD",
-      "LactMed",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": "3",
-    "iarcCitation": "Vol. 71 (1999)",
-    "iarcNote": "Evidence inadequate to classify either way.",
-    "adiCitation": null,
-    "pathwayCount": 480,
-    "topPathways": [
-      {
-        "name": "Cytokine Signaling in Immune system",
-        "pValue": "4.69e-31"
-      },
-      {
-        "name": "Signaling by Interleukins",
-        "pValue": "3.46e-27"
-      },
-      {
-        "name": "Cellular responses to stress",
-        "pValue": "8.14e-26"
-      },
-      {
-        "name": "Cellular responses to stimuli",
-        "pValue": "3.03e-25"
-      },
-      {
-        "name": "Interleukin-4 and Interleukin-13 signaling",
-        "pValue": "1.74e-20"
-      }
-    ]
   },
   {
     "eNumber": "E319",
@@ -6303,84 +6012,6 @@
     "adiCitation": null
   },
   {
-    "eNumber": "E339",
-    "name": "Copper",
-    "pubchemCid": 23978,
-    "concern": "high",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [
-      "Brain Neoplasms",
-      "Breast Neoplasms",
-      "Carcinoma, Hepatocellular",
-      "Carcinoma, Renal Cell",
-      "Colorectal Neoplasms",
-      "Intestinal Neoplasms",
-      "Liver Neoplasms",
-      "Liver Neoplasms, Experimental",
-      "Neoplasm Micrometastasis",
-      "Neoplasms",
-      "Precancerous Conditions",
-      "Prostatic Neoplasms",
-      "Congenital Abnormalities",
-      "Chemical and Drug Induced Liver Injury",
-      "Fatty Liver",
-      "Hepatitis",
-      "Hepatitis, Animal",
-      "Hepatitis, Chronic",
-      "Liver Cirrhosis",
-      "Liver Cirrhosis, Biliary",
-      "Liver Failure, Acute",
-      "Non-alcoholic Fatty Liver Disease",
-      "Kidney Diseases",
-      "Kidney Failure, Chronic",
-      "Renal Insufficiency, Chronic",
-      "Nervous System Diseases",
-      "Neurodegenerative Diseases",
-      "Heavy Metal Poisoning",
-      "Heavy Metal Poisoning, Nervous System",
-      "Poisoning",
-      "Metabolic Syndrome"
-    ],
-    "pregnancyNote": "Literature-reported pregnancy complications: Premature Birth.",
-    "diabetesNote": "Linked in toxicology literature to: Diabetes Mellitus; Diabetes Mellitus, Type 2; Hyperglycemia; Insulin Resistance.",
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem",
-      "CTD",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 660,
-    "topPathways": [
-      {
-        "name": "Signal Transduction",
-        "pValue": "8.75e-31"
-      },
-      {
-        "name": "Cellular responses to stimuli",
-        "pValue": "3.15e-28"
-      },
-      {
-        "name": "Cellular responses to stress",
-        "pValue": "1.73e-25"
-      },
-      {
-        "name": "Cell Cycle",
-        "pValue": "5.14e-22"
-      },
-      {
-        "name": "Cell Cycle, Mitotic",
-        "pValue": "5.86e-22"
-      }
-    ]
-  },
-  {
     "eNumber": "E339(i)",
     "name": "Monosodium phosphate",
     "pubchemCid": 23672064,
@@ -6500,12 +6131,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "70 mg/kg bw/day (as phosphorus, MTDI)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 26th meeting (1982) — group Maximum Tolerable Daily Intake (MTDI) of 70 mg/kg bw as phosphorus, covering all phosphates/polyphosphates from food and additive sources; reaffirmed at the 102nd meeting (2026)."
   },
   {
     "eNumber": "E340(ii)",
@@ -6956,12 +6587,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "Niacinamide (nicotinamide, Vitamin B3) carries no numerical ADI; it is treated as an essential nutrient with an 'ADI not specified' designation, consistent with JECFA's standard treatment of vitamin-class food additives.",
     "pathwayCount": 190,
     "topPathways": [
       {
@@ -8775,12 +8406,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 9th meeting (1965) — included in the group ADI 'not limited' for the carbonate/hydrogen carbonate family of alkalis and raising agents.",
     "pathwayCount": 6,
     "topPathways": [
       {
@@ -8842,12 +8473,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 9th meeting (1965) — included in the group ADI 'not limited' for the carbonate/hydrogen carbonate family of alkalis and neutralizing agents."
   },
   {
     "eNumber": "E501(ii)",
@@ -8977,12 +8608,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA — acids/bases used as pH-regulating processing aids (e.g. hydrochloric acid) are assigned ADI 'not limited', reflecting self-limiting use and neutralization during processing.",
     "pathwayCount": 90,
     "topPathways": [
       {
@@ -9219,12 +8850,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "PTWI 14 mg/kg bw/week (as Sn)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 33rd meeting (1988), reiterated 55th meeting (2000) — Provisional Tolerable Weekly Intake of 14 mg/kg bw, expressed as tin, covering all tin sources including stannous chloride.",
     "pathwayCount": 24,
     "topPathways": [
       {
@@ -9428,12 +9059,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "Magnesium salts used as food additives (firming/sequestering agents) are consistently assigned a group ADI 'not specified' by JECFA, reflecting magnesium's status as an essential dietary mineral.",
     "pathwayCount": 11,
     "topPathways": [
       {
@@ -9482,12 +9113,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI allocated; PMTDI 0.05–0.5 mg/kg bw/day (as Cu)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 17th meeting (1973) — no ADI allocated; Provisional Maximum Tolerable Daily Intake of 0.05–0.5 mg/kg bw as copper established at the 26th meeting (1982).",
     "pathwayCount": 400,
     "topPathways": [
       {
@@ -9533,12 +9164,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Group PTWI 1–2 mg/kg bw/week (as Al)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "EFSA (2008) Tolerable Weekly Intake of 1 mg Al/kg bw; JECFA (74th meeting, 2011) PTWI of 2 mg/kg bw/week — both apply across all aluminium-containing food additives (E173, E520–523, E541, E554–559) combined, not per-substance.",
     "pathwayCount": 92,
     "topPathways": [
       {
@@ -9677,12 +9308,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA — strong alkali processing aids/acidity regulators (potassium hydroxide) are assigned ADI 'not limited'.",
     "pathwayCount": 15,
     "topPathways": [
       {
@@ -9781,12 +9412,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA — ammonium hydroxide/ammonia used as a pH-adjusting agent is assigned ADI 'not limited'; the body rapidly metabolizes ammonia via the urea cycle at food-use levels.",
     "pathwayCount": 33,
     "topPathways": [
       {
@@ -9826,12 +9457,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA — ammonium hydroxide used as a pH-adjusting agent (e.g. in cocoa processing) is assigned ADI 'not limited'.",
     "pathwayCount": 20,
     "topPathways": [
       {
@@ -10074,12 +9705,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Group PTWI 1–2 mg/kg bw/week (as Al)",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "EFSA (2018 re-evaluation of E520–523/E541) and JECFA (2011) apply the same group aluminium PTWI (1–2 mg/kg bw/week) covering sodium aluminium phosphate alongside the aluminium sulfates."
   },
   {
     "eNumber": "E550",
@@ -10100,12 +9731,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 29th meeting (1985) — group ADI 'not specified' for silicon dioxide and certain silicates (including sodium, aluminium and calcium silicates).",
     "pathwayCount": 10,
     "topPathways": [
       {
@@ -10153,12 +9784,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 29th meeting (1985) — group ADI 'not specified' for silicon dioxide and certain silicates. EFSA's 2018 re-evaluation could not confirm this due to data limitations on nanoparticle characterisation, but did not identify a specific toxicity concern at current use levels.",
     "pathwayCount": 256,
     "topPathways": [
       {
@@ -10533,12 +10164,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "Fatty acids (including palmitic acid) used as food additives under the E570 'fatty acids' group are assigned ADI 'not specified' by JECFA, reflecting their status as normal dietary constituents.",
     "pathwayCount": 255,
     "topPathways": [
       {
@@ -10991,12 +10622,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No numerical ADI; residues ≤1–2 mg/kg in crustacean meat not of toxicological concern",
+    "adiPopulation": "consumers of treated shrimp/crustaceans",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 44th meeting (1995) and SCF (2003): database insufficient to set an ADI, but treatment of crustacea at up to 50 mg/L (residues ~1 mg/kg edible portion) judged not of toxicological concern. EFSA (2014) concurred, allowing residues up to 2 mg/kg.",
     "pathwayCount": 33,
     "topPathways": [
       {
@@ -11285,33 +10916,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "0–1 mg/kg bw/day",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
-  },
-  {
-    "eNumber": "E636",
-    "name": "Maltol",
-    "pubchemCid": null,
-    "concern": "high",
-    "halalStatus": "mashbooh",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 25th meeting (1981), maintained through the 65th meeting (2005). The 86th meeting (2018) subsequently found 'no safety concern at current levels of intake' when maltol is used specifically as a flavouring agent, superseding the numeric ADI for that use."
   },
   {
     "eNumber": "E637",
@@ -11424,50 +11034,6 @@
     ]
   },
   {
-    "eNumber": "E639",
-    "name": "L-Alanine",
-    "pubchemCid": null,
-    "concern": "ok",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 5,
-    "topPathways": [
-      {
-        "name": "B-WICH complex positively regulates rRNA expression",
-        "pValue": "2.35e-02"
-      },
-      {
-        "name": "Positive epigenetic regulation of rRNA expression",
-        "pValue": "2.35e-02"
-      },
-      {
-        "name": "Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors",
-        "pValue": "2.35e-02"
-      },
-      {
-        "name": "Transcriptional regulation of granulopoiesis",
-        "pValue": "2.35e-02"
-      },
-      {
-        "name": "Epigenetic regulation of gene expression",
-        "pValue": "4.56e-02"
-      }
-    ]
-  },
-  {
     "eNumber": "E640(i)",
     "name": "Glycine",
     "pubchemCid": 750,
@@ -11515,50 +11081,6 @@
     "eNumber": "E641",
     "name": "L-Leucine",
     "pubchemCid": 6106,
-    "concern": "ok",
-    "halalStatus": "halal",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "PubChem"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 11,
-    "topPathways": [
-      {
-        "name": "Amino acid transport across the plasma membrane",
-        "pValue": "4.06e-05"
-      },
-      {
-        "name": "Basigin interactions",
-        "pValue": "4.06e-05"
-      },
-      {
-        "name": "SLC-mediated transport of amino acids",
-        "pValue": "4.06e-05"
-      },
-      {
-        "name": "Cell surface interactions at the vascular wall",
-        "pValue": "1.09e-03"
-      },
-      {
-        "name": "Defective SLC7A7 causes lysinuric protein intolerance (LPI)",
-        "pValue": "1.09e-03"
-      }
-    ]
-  },
-  {
-    "eNumber": "E641",
-    "name": "L-Leucine",
-    "pubchemCid": null,
     "concern": "ok",
     "halalStatus": "halal",
     "toxicityEndpoints": [],
@@ -11875,50 +11397,6 @@
   },
   {
     "eNumber": "E920",
-    "name": "L-Cysteine",
-    "pubchemCid": null,
-    "concern": "moderate",
-    "halalStatus": "mashbooh",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null,
-    "pathwayCount": 58,
-    "topPathways": [
-      {
-        "name": "Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects",
-        "pValue": "4.31e-04"
-      },
-      {
-        "name": "Cysteine formation from homocysteine",
-        "pValue": "4.31e-04"
-      },
-      {
-        "name": "Defective binding of RB1 mutants to E2F1,(E2F2, E2F3)",
-        "pValue": "4.31e-04"
-      },
-      {
-        "name": "Signaling by Interleukins",
-        "pValue": "4.31e-04"
-      },
-      {
-        "name": "Cytokine Signaling in Immune system",
-        "pValue": "1.19e-03"
-      }
-    ]
-  },
-  {
-    "eNumber": "E920",
     "name": "L-Cysteine hydrochloride",
     "pubchemCid": 60960,
     "concern": "moderate",
@@ -11930,27 +11408,6 @@
     "allergens": [],
     "sources": [
       "PubChem",
-      "GHS Classification"
-    ],
-    "adi": null,
-    "adiPopulation": null,
-    "iarcGroup": null,
-    "iarcCitation": null,
-    "iarcNote": null,
-    "adiCitation": null
-  },
-  {
-    "eNumber": "E920",
-    "name": "L-Cysteine hydrochloride",
-    "pubchemCid": null,
-    "concern": "moderate",
-    "halalStatus": "mashbooh",
-    "toxicityEndpoints": [],
-    "pregnancyNote": null,
-    "diabetesNote": null,
-    "hypertensionNote": null,
-    "allergens": [],
-    "sources": [
       "GHS Classification"
     ],
     "adi": null,
@@ -12044,12 +11501,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI / no treatment level set",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 9th meeting (1965) — 'no treatment level set'; caution noted as a powerful oxidising substance. Specification withdrawn in 2000 for lack of use data.",
     "pathwayCount": 21,
     "topPathways": [
       {
@@ -12089,12 +11546,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI / no treatment level set",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA, 9th meeting (1965) — evaluated alongside potassium persulfate as a flour-strengthening agent; no ADI or treatment level set. Specification withdrawn in 2000."
   },
   {
     "eNumber": "E924a",
@@ -12215,12 +11672,12 @@
       "CTD",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No ADI; acceptable treatment level 0–2.5 g/kg cake flour",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 29th meeting (1985) — regulated by an acceptable treatment level rather than an ADI. Not authorized as a flour-treatment agent in the EU; permitted in the US and Canada.",
     "pathwayCount": 44,
     "topPathways": [
       {
@@ -12361,12 +11818,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified; acceptable treatment level 0–40 mg/kg flour",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA, 7th meeting (1963) set the flour-treatment level; ADI 'not specified' confirmed at the 63rd meeting (2004). Classified by IARC (Vol. 71, 1999) with respect to carcinogenicity.",
     "pathwayCount": 73,
     "topPathways": [
       {
@@ -12406,12 +11863,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "No distinct ADI established — regulated as a flour-treatment agent by use level",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "JECFA (9th meeting, 1965 monograph series) evaluated calcium peroxide alongside the other flour-bleaching peroxide/persulfate agents without allocating a numerical ADI; use is controlled by permitted treatment levels (e.g. Health Canada: max 100 ppm in bread flour)."
   },
   {
     "eNumber": "E938",
@@ -12492,12 +11949,12 @@
       "LactMed",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not applicable — inert packaging/processing gas",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "Nitrogen is a normal atmospheric constituent used as a packaging and processing gas; it is of no toxicological concern and is not assigned a numerical ADI.",
     "pathwayCount": 183,
     "topPathways": [
       {
@@ -12586,12 +12043,12 @@
       "PubChem",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified — approved propellant, GMP-limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "JECFA evaluation of butane as a food-grade propellant (e.g. in aerosol whipped cream) found no safety concern at levels used in accordance with good manufacturing practice; no numerical ADI assigned.",
     "pathwayCount": 51,
     "topPathways": [
       {
@@ -12632,12 +12089,12 @@
       "EFSA OpenFoodTox",
       "GHS Classification"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not specified — approved propellant, GMP-limited",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null
+    "adiCitation": "Evaluated alongside butane (E943a) as a food-grade aerosol propellant; no safety concern at GMP use levels and no numerical ADI assigned."
   },
   {
     "eNumber": "E944",
@@ -12756,12 +12213,12 @@
       "PubChem",
       "CTD"
     ],
-    "adi": null,
-    "adiPopulation": null,
+    "adi": "Not applicable — inert packaging gas",
+    "adiPopulation": "general population",
     "iarcGroup": null,
     "iarcCitation": null,
     "iarcNote": null,
-    "adiCitation": null,
+    "adiCitation": "Oxygen is a normal atmospheric constituent used as a packaging gas (e.g. modified-atmosphere packaging); it is of no toxicological concern and is not assigned a numerical ADI.",
     "pathwayCount": 597,
     "topPathways": [
       {
